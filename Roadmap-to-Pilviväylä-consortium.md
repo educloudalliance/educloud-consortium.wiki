@@ -40,6 +40,7 @@ The overall timetable towards pilot is below. The dates given in the image might
 * **Date & time:** 28.3.2014 
 * **Location:** Helsinki 
 * **Lead:** CSC/Aktors.ee
+* Read/listen more about X-road in Finnish from here http://wms.magneetto.com/VM/2014_0306_seminaari/view
 
 ## X-Road Pilot Day 
 **Description:** Day long X-road education. Instructor from Estonia. This is for organizations involved in Pilviväylä pilot in september. Participants are invited to the event by email. Organized by CSC.  
