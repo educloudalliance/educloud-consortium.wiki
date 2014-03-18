@@ -14,13 +14,16 @@ The overall timetable towards pilot is below. The dates given in the image might
 
 ## Consortium Workshop 2
 **Description:**
+* **Date & time:** 19.5.2014
+* **Location:** Sitra?. Details will be sent by email. 
 
 ## Pilviväylä Pilot Design Day 1
-* Date & time: 7.4.2014, 10:00-16:00
-* Location: Helsinki
-* Details will be sent by email. 
+**Description:**
+* **Date & time:** 7.4.2014, 10:00-16:00
+* **Location:** Helsinki. Details will be sent by email. 
 
 ## Pilviväylä Pilot Design Day 2
+**Description:**
 * Date & time: 19.5.2014 (Planned, not final)
 * Location: Tampere
 * Details will be sent by email. 
