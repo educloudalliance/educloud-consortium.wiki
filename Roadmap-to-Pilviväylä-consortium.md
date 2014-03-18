@@ -23,3 +23,6 @@ Consortium workshop 1 starts the public work towards Finnish Edutech Consortium.
 
 ## X-Road Pilot Day 
 * This will be organized either 28.4.2014 or 29.4.2014. Date will be fixed later and corrected here too. 
+
+## Demola Summer Start
+* We will use Demola platform to form a developer team for the summer. The team will be responsible for implementing the basaar - webshop -service. The team will be paid and that resource comes from consortium participant fees. 
