@@ -17,10 +17,14 @@ Consortium workshop 1 starts the public work towards Finnish Edutech Consortium.
 * ...
 
 ## Pilviväylä Pilot Design Day 1
-* ...
+* Date & time: 7.4.2014, 10:00-16:00
+* Location: Helsinki
+* Details will be sent by email. 
 
 ## Pilviväylä Pilot Design Day 2
-* ...
+* Date & time: 19.5.2014 (Planned, not final)
+* Location: Tampere
+* Details will be sent by email. 
 
 ## X-Road Developer Day
 * ...
