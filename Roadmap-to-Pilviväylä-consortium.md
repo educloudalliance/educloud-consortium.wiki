@@ -13,7 +13,7 @@ Consortium workshop 1 starts the public work towards Finnish Edutech Consortium.
 * The resources gathered from given fees are used in Pilviväylä Basaar development. Basaar is the "webshop" element in the service. 
 * If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]
 
-## Consortium Workshop 1 and 2
+## Consortium Workshop 2
 * ...
 
 ## Pilviväylä Pilot Design Day 1 and 2
