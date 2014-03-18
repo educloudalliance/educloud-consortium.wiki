@@ -7,41 +7,50 @@ The overall timetable towards pilot is below. The dates given in the image might
 ***
 ## Consortium Kickoff (Organizer meetup, priavate)
 * **Date & Time:** 8.4.2014 
+* **Lead:** VTT
 
 ## Consortium Workshop 1
 
 **Description:** Consortium workshop 1 starts the public work towards Finnish Edutech Consortium. Every Edutech company is welcome to participate in the process for a modest fee. Fees are fixed in the near future and announced here. The resources gathered from given fees are used in Pilviväylä Basaar development. Basaar is the "webshop" element in the Pilviväylä service. If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]
 * **Date & Time:** 
 * **Location:** Sitra?. Details will be sent by email. 
+* **Lead:** VTT
+
 
 ## Consortium Workshop 2
 **Description:**
 * **Date & time:** 19.5.2014
 * **Location:** Sitra?. Details will be sent by email. 
+* **Lead:** VTT
 
 ## Pilviväylä Pilot Design Day 1
 **Description:**
 * **Date & time:** 7.4.2014, 10:00-16:00
 * **Location:** Helsinki. Details will be sent by email. 
+* **Lead:** Gosei Oy
 
 ## Pilviväylä Pilot Design Day 2
 **Description:**
 * **Date & time:** 19.5.2014 (Planned, not final)
 * **Location:** Tampere. Details will be sent by email. 
+* **Lead:** Gosei Oy
 
 ## X-Road Developer Day (Pilviväylä project personnel only)
 **Description:** Day long X-road education. Instructor from Estonia. Organized by CSC.  
 * **Date & time:** 28.3.2014 
 * **Location:** Helsinki 
+* **Lead:** CSC/Aktors.ee
 
 ## X-Road Pilot Day 
 **Description:** Day long X-road education. Instructor from Estonia. This is for organizations involved in Pilviväylä pilot in september. Participants are invited to the event by email. Organized by CSC.  
 * This will be organized either 28.4.2014 or 29.4.2014. Date will be fixed later and corrected here too. 
 * **Date & time:** TBD
 * **Location:** Helsinki, CSC facilities.  
+* **Lead:** CSC/Aktors.ee
 
 ## Demola Summer Start
 * We will use Demola platform to form a developer team for the summer. The team will be responsible for implementing the basaar - webshop -service. The team will be paid and that resource comes from consortium participant fees. 
+* **Lead:** OKM/COSS/Demola Network
 
 ## Alpha version
 Majority of the efforts aim towards this milestone. We plan to release pilot version of the platform around September 2013
