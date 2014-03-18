@@ -4,6 +4,8 @@ The overall timetable towards pilot is below. The dates given in the image might
 ![Roadmap](https://raw.github.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/consortium-roadmap.png)
 
 
+***
+
 ## Consortium Workshop 1 and 2
 
 Consortium workshop 1 starts the public work towards Finnish Edutech Consortium. Every Edutech company is welcome to participate in the process for a modest fee. 
