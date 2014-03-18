@@ -8,13 +8,12 @@ The overall timetable towards pilot is below. The dates given in the image might
 
 ## Consortium Workshop 1
 
-**Description:** Consortium workshop 1 starts the public work towards Finnish Edutech Consortium. Every Edutech company is welcome to participate in the process for a modest fee. 
-* Fees are fixed in the near future and announced here. 
-* The resources gathered from given fees are used in Pilviväylä Basaar development. Basaar is the "webshop" element in the service. 
-* If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]
+**Description:** Consortium workshop 1 starts the public work towards Finnish Edutech Consortium. Every Edutech company is welcome to participate in the process for a modest fee. Fees are fixed in the near future and announced here. The resources gathered from given fees are used in Pilviväylä Basaar development. Basaar is the "webshop" element in the Pilviväylä service. If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]
+* **Date & Time:** 
+
 
 ## Consortium Workshop 2
-* ...
+**Description:**
 
 ## Pilviväylä Pilot Design Day 1
 * Date & time: 7.4.2014, 10:00-16:00
