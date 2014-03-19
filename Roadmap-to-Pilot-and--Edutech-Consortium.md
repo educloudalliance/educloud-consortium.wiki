@@ -18,6 +18,9 @@ In the first workshop we have two topics to discuss and make needed decisions:
 * **VTT open product management applied to Pilviväylä product.** Intention is to bring first version of product management plan for discussions (VTT/OKM/Jarkko Moilanen). Workshop participants are allowed to comment plan and acting Product Manager (Jarkko Moilanen) will make needed alterations before the next workshop. 
 * **framework and boundaries for consortium.** Initial plan and rules for consortium for discussions (VTT/COSS). COSS personnel will adjust the plans before next workshop based on given feedback by the workshop 1 participants. 
 
+**Material:** 
+* Links to some materials which describe the VTT product management model. 
+
 If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]. COSS will keep public track of companies involved. 
 
 * **Date & Time:** 9.5.2014.  
