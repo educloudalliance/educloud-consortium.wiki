@@ -62,7 +62,8 @@ In the first workshop we will focus on selecting use cases to be demonstrated in
 * Itslearning
 
 ## Pilviväylä Pilot Design Day 2
-**Description:**
+**Description:** In the second Pilot Design Day we continue the work started earlier. e-Learning platform providers are expected to identify and invite headmasters from suitable schools, which will be used as platforms for pilot. The use cases and pilot schools are matched at this event. Participating organizatiosn are the same as in Design Day 1 + headmasters. 
+ 
 * **Date & time:** 19.5.2014 (Planned, not final)
 * **Location:** Tampere. Details will be sent by email. 
 * **Lead:** Gosei Oy
@@ -72,10 +73,10 @@ In the first workshop we will focus on selecting use cases to be demonstrated in
 * **Date & time:** 28.3.2014 
 * **Location:** Helsinki 
 * **Lead:** CSC/Aktors.ee
-* Read/listen more about X-road in Finnish from here http://wms.magneetto.com/VM/2014_0306_seminaari/view
+* **Material:** Read/listen more about X-road in Finnish from here http://wms.magneetto.com/VM/2014_0306_seminaari/view
 
 ## X-Road Pilot Day 
-**Description:** Day long X-road education. Instructor from Estonia. This is for organizations involved in Pilviväylä pilot in september. Participants are invited to the event by email. Organized by CSC.  
+**Description:** Day long X-road education. Instructor from Estonia. This is for organizations involved in Pilviväylä pilot in september. Participants are invited to the event by email. Primary participants are the organizations related to pilot. Event is organized by CSC/Aktors.ee.  
 * This will be organized either 28.4.2014 or 29.4.2014. Date will be fixed later and corrected here too. 
 * **Date & time:** TBD
 * **Location:** Helsinki, CSC facilities.  
