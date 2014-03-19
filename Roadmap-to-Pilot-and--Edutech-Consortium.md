@@ -1,11 +1,12 @@
 Pilviväylä Consortium as planned to be the organization responsible for Pilviväylä service. Consortium will be formed during spring/summer 2014. In the same process Open Product Management Model (design by VTT) is applied to Pilviväylä service. [COSS – Centre for Open Source Software](http://coss.fi) will act as an umbrella for the consortium building. It has not been decided that "Pilviväylä product" will remain under COSS in the future. 
 
 The overall timetable towards pilot is below. The dates given in the image might change, but it should give you an overview of what happens and when. Items in the roadmap are discussed below the image. The dates are listed under the topics and those should be obeyed. Expect the written dates to be more accurate than the ones in image.  
-![Roadmap](https://raw.github.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/consortium-roadmap.png)
 
+![Roadmap](https://raw.github.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/consortium-roadmap.png)
 
 ***
 ## Consortium Kickoff (Organizer meetup, private)
+**Description:** OKM, COSS, VTT and CSC gather together to define content for the future workshops and working methods. 
 * **Date & Time:** 8.4.2014 
 * **Lead:** VTT
 
@@ -14,11 +15,10 @@ The overall timetable towards pilot is below. The dates given in the image might
 **Description:** Consortium workshop 1 starts the public work towards Finnish Edutech Consortium. Every Edutech company is welcome to participate in the process for a modest fee. Fees are fixed in the near future and announced here. The resources gathered from given fees are used in Pilviväylä Basaar development. Basaar is the "webshop" element in the Pilviväylä service. Consortium is open to all, from startups to international companies. 
 
 In the first workshop we have two topics to discuss and make needed decisions: 
-* VTT open product management applied to Pilviväylä product and (VTT/OKM/Jarkko Moilanen)
-* framework and boundaries for consortium (VTT/COSS). 
+* **VTT open product management applied to Pilviväylä product.** Intention is to bring first version of product management plan for discussions (VTT/OKM/Jarkko Moilanen). Workshop participants are allowed to comment plan and acting Product Manager (Jarkko Moilanen) will make needed alterations before the next workshop. 
+* **framework and boundaries for consortium.** Initial plan and rules for consortium for discussions (VTT/COSS). COSS personnel will adjust the plans before next workshop based on given feedback by the workshop 1 participants. 
 
 If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]. COSS will keep public track of companies involved. 
-
 
 * **Date & Time:** 9.5.2014.  
 * **Location:** Sitra?. Details will be sent by email. 
@@ -26,7 +26,7 @@ If your company wants to participate in forming the Finnish Edutech Consortium, 
 
 
 ## Consortium Workshop 2
-**Description:**
+**Description:** In the 2nd workshop we continue working with the product management plan and consortium framework. Acting Product manager (Jarkko Moilanen) will present the adjusted product management documentation. COSS personnel will present the adjusted consortium framework. At the end of this workshop we should have accepted versions of both documents, in which all consortium participants are ready to commit.  
 * **Date & time:** 19.5.2014
 * **Location:** Sitra?. Details will be sent by email. 
 * **Lead:** VTT
