@@ -1,7 +1,2 @@
-Welcome to the pilvivayla-consortium wiki!
+Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
 
-dog | ||
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
