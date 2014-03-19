@@ -5,7 +5,7 @@ The overall timetable towards pilot is below. The dates given in the image might
 
 
 ***
-## Consortium Kickoff (Organizer meetup, priavate)
+## Consortium Kickoff (Organizer meetup, private)
 * **Date & Time:** 8.4.2014 
 * **Lead:** VTT
 
