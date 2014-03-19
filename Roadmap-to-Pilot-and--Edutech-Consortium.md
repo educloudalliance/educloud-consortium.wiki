@@ -28,8 +28,10 @@ If your company wants to participate in forming the Finnish Edutech Consortium, 
 ## Consortium Workshop 2
 **Description:** In the 2nd workshop we continue working with the product management plan and consortium framework. Acting Product manager (Jarkko Moilanen) will present the adjusted product management documentation. COSS personnel will present the adjusted consortium framework. At the end of this workshop we should have accepted versions of both documents, in which all consortium participants are ready to commit.  
 * **Date & time:** 19.5.2014
-* **Location:** Sitra?. Details will be sent by email. 
+* **Location:** Tampere?. Details will be sent by email. 
 * **Lead:** VTT
+
+## Official announcements
 
 ## Pilviväylä Pilot Design Day 1
 **Description:**
