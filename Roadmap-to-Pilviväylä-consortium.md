@@ -19,6 +19,7 @@ In the first workshop we have two topics to discuss and make needed decisions:
 * VTT open product management applied to Pilviväylä product and (VTT/OKM/Jarkko Moilanen)
 * framework and boundaries for consortium (VTT/COSS). 
 
+
 * **Date & Time:** 9.5.2014.  
 * **Location:** Sitra?. Details will be sent by email. 
 * **Lead:** VTT
