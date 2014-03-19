@@ -35,6 +35,7 @@ If your company wants to participate in forming the Finnish Edutech Consortium, 
 * **Lead:** VTT
 
 ## Official announcements
+**21.5.2014 is reserved for announcements regarding the consortium and Pilviväylä service.** 
 
 ## Pilviväylä Pilot Design Day 1
 **Description:**  Design Day is for pilot related organizations. Pilviväylä project team invites organizations to the event. Pilot will intentionally have limited scope regarding the amount of companies involved. Invited participants will include service providers, e-Learning platform providers and publishers. Anyone left out at this stage will have equal opportunities to join after the pilot. More important is to participate in building the consortium. 
