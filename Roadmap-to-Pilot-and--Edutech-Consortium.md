@@ -47,8 +47,19 @@ In the first workshop we will focus on selecting use cases to be demonstrated in
 * **Lead:** Gosei Oy
 
 **Invited companies and organizations include:**
-* ...
-* ...
+* Peda.net
+* Sanoma
+* Fronter Nordic
+* Haltu Oy
+* Mediamaisteri Group Oy
+* e-Oppi Oy
+* Ubiikki Oy
+* Microsoft
+* Mobie Oy
+* Tabletkoulu
+* Otava Kustannus
+* Kansalliskirjasto
+* Itslearning
 
 ## Pilviväylä Pilot Design Day 2
 **Description:**
