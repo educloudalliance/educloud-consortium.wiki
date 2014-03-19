@@ -11,7 +11,14 @@ The overall timetable towards pilot is below. The dates given in the image might
 
 ## Consortium Workshop 1
 
-**Description:** Consortium workshop 1 starts the public work towards Finnish Edutech Consortium. Every Edutech company is welcome to participate in the process for a modest fee. Fees are fixed in the near future and announced here. The resources gathered from given fees are used in Pilviväylä Basaar development. Basaar is the "webshop" element in the Pilviväylä service. If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]
+**Description:** Consortium workshop 1 starts the public work towards Finnish Edutech Consortium. Every Edutech company is welcome to participate in the process for a modest fee. Fees are fixed in the near future and announced here. The resources gathered from given fees are used in Pilviväylä Basaar development. Basaar is the "webshop" element in the Pilviväylä service. Consortium is open to all, from startups to international companies. 
+
+If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]. COSS will keep public track of companies involved. 
+
+In the first workshop we have two topics to discuss and make needed decisions: 
+* VTT open product management applied to Pilviväylä product and (VTT/OKM/Jarkko Moilanen)
+* framework and boundaries for consortium (VTT/COSS). 
+
 * **Date & Time:** 9.5.2014.  
 * **Location:** Sitra?. Details will be sent by email. 
 * **Lead:** VTT
