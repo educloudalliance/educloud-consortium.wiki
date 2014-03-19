@@ -37,10 +37,17 @@ If your company wants to participate in forming the Finnish Edutech Consortium, 
 ## Official announcements
 
 ## Pilviväylä Pilot Design Day 1
-**Description:**
+**Description:**  Design Day is for pilot related organizations. Pilviväylä project team invites organizations to the event. Pilot will intentionally have limited scope regarding the amount of companies involved. Invited participants will include service providers, e-Learning platform providers and publishers. Anyone left out at this stage will have equal opportunities to join after the pilot. More important is to participate in building the consortium. 
+
+In the first workshop we will focus on selecting use cases to be demonstrated in the pilot in September. Pilviväylä team has some (5-6) use cases, but those function as a starting point for further discussions. Participants may also create new use cases during the workshop. The workshop brings together needed organizations to begin technical intergrations and other modifications in platforms and products. 
+
 * **Date & time:** 7.4.2014, 10:00-16:00
 * **Location:** Helsinki. Details will be sent by email. 
 * **Lead:** Gosei Oy
+
+**Invited companies and organizations include:**
+* ...
+* ...
 
 ## Pilviväylä Pilot Design Day 2
 **Description:**
