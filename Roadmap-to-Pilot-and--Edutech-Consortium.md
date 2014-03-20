@@ -88,4 +88,4 @@ In the first workshop we will focus on selecting use cases to be demonstrated in
 * **Lead:** OKM/COSS/Demola Network
 
 ## Alpha version
-Majority of the efforts aim towards this milestone. We plan to release pilot version of the platform around September 2013
+Majority of the efforts aim towards this milestone. We plan to release pilot version of the platform around September 2014
