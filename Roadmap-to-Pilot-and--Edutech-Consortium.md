@@ -83,7 +83,8 @@ In the first workshop we will focus on selecting use cases to be demonstrated in
 * **Lead:** CSC/Aktors.ee
 
 ## Demola Summer Start
-* We will use Demola platform to form a developer team for the summer. The team will be responsible for implementing the basaar - webshop -service. The team will be paid and that resource comes from consortium participant fees. 
+* We will use Demola platform to form a developer team for the summer. Demola staff will seek and select needed team members from three universities in Tampere. Team will be hired by Demola Network for the summer time. The team will be responsible for implementing the basaar - webshop -service. The team will be paid and that resource comes from consortium participant fees. 
+
 * **Lead:** OKM/COSS/Demola Network
 
 ## Alpha version
