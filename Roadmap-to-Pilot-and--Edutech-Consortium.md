@@ -56,7 +56,7 @@ In the first workshop we will focus on selecting use cases to be demonstrated in
 * Ubiikki Oy
 * Microsoft
 * Mobie Oy
-* Tabletkoulu
+* Tabletkoulu Oy
 * Otava Kustannus
 * Kansalliskirjasto
 * Itslearning
