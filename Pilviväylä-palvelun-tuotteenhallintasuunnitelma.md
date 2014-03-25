@@ -1,8 +1,8 @@
+<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
+
 ## 1. Johdanto
 
 Tämä dokumentti kuvaa Pilviväylä palvelun tuotteenhallintasuunnitelman. Pilviväylän –johtoryhmä (EduCloud Steering Group) päättää tämän dokumentin muutoksista ja ylläpitää tätä dokumenttia. 
-
-<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
 
 Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan rooleista ja niiden tehtävistä](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Liite 1) sekä [tuotteenhallinnan yleiskuvaus](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Liite 2).  
 
