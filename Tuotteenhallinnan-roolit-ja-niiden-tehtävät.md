@@ -1,4 +1,7 @@
-Tällä sivulla määritellään Pilviväylä palvelun tuotteenhallinnan roolit ja niihin sisältyvät tehtävät. Kuvaukset ja roolit tarkentuvat kevään/kesän 2014 aikana.<p style="color:red;">ALUSTAVIA MÄÄRITYKSIÄ<p/>
+Tällä sivulla määritellään Pilviväylä palvelun tuotteenhallinnan roolit ja niihin sisältyvät tehtävät. Kuvaukset ja roolit tarkentuvat kevään/kesän 2014 aikana.
+
+Tila: ALUSTAVIA MÄÄRITYKSIÄ
+
 
 | Rooli | Tehtävät | 
 | ----- | -------- | 
