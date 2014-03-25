@@ -13,7 +13,7 @@ Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan ro
 | Ohjelmiston tiedot | | 
 | ----- | -------- | 
 | **Ohjelmiston nimi** | Pilviväylä / EduCloud |
-| **Ohjelmiston jakelutapa / asennustapa** | |
+| **Ohjelmiston jakelutapa / asennustapa** | Pilviväylä koostuu useista itsenäisistä palveluista. Asennus ja käyttöönotto erillisen ohjeistuksen mukaan [LINKKI] |
 
 ## 3. Pilviväylä palvelun tuotteenhallinnan roolit ja organisaatiot
 
