@@ -1,5 +1,8 @@
 Tällä sivulla määritellään Pilviväylä palvelun tuotteenhallinnan roolit ja niihin sisältyvät tehtävät. Kuvaukset ja roolit tarkentuvat kevään/kesän 2014 aikana.
 
+<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
+
+
 * Dokumentin tila: draft
 * Vastuuhenkilö: Jarkko Moilanen (OKM)
 
