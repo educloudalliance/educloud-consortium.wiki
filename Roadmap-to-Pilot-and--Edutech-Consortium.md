@@ -55,6 +55,7 @@ In the first workshop we will focus on selecting use cases to be demonstrated in
 * e-Oppi Oy
 * Ubiikki Oy
 * Microsoft
+* Neoxen Oy
 * Mobie Oy
 * Tabletkoulu Oy
 * Otava Kustannus
