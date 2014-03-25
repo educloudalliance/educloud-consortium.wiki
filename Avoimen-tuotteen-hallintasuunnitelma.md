@@ -1,1 +1,0 @@
-# Pilviväylä palvelun tuotteenhallintasuunnitelma 
