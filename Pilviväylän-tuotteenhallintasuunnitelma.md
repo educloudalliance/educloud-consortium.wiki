@@ -10,6 +10,10 @@ Tämä dokumentti kuvaa Pilviväylä palvelun tuotteenhallintasuunnitelman. Pilv
 Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan rooleista ja niiden tehtävistä](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Liite 1) sekä [tuotteenhallinnan yleiskuvaus](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Liite 2).  
 
 ## 2. Pilviväylä palvelun tuotteenhallinnan perustiedot
+| Ohjelmiston tiedot | | 
+| ----- | -------- | 
+| **Ohjelmiston nimi** | Pilviväylä / EduCloud |
+| **Ohjelmiston jakelutapa / asennustapa** | |
 
 ## 3. Pilviväylä palvelun tuotteenhallinnan roolit ja organisaatiot
 
