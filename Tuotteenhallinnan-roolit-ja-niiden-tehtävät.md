@@ -1,4 +1,5 @@
 Tällä sivulla määritellään Pilviväylä palvelun tuotteenhallinnan roolit ja niihin sisältyvät tehtävät. Kuvaukset ja roolit tarkentuvat kevään/kesän 2014 aikana.
+
 | Rooli | Tehtävät | 
 | ----- | -------- | 
 | **Ensimmäisen version rahoittaja** | <ol><li> Rahoittaa ensimmäisen version kehityksen.</li> <li> Velvoittaa mallin mukaiseen toimintaan osana ensimmäisen version rahoituspäätösprosessia. </li> <li> Käynnistää hallinnan suunnittelun ja toteutuksen kyseiselle ohjelmistolle yhdessä Omistajan kanssa (organisoituminen ja toiminnan käynnistys, hyväksyy hallintasuunnitelman). </li></ol> |
