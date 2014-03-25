@@ -1,3 +1,6 @@
+<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
+
+
 Tuotteenhallinnan suunnitelmassa määritellään tuotteenhallintamalli, vastuiden kiinnittäminen ja hallinnan lisämääritykset hallinnan alla olevalle ohjelmistolle. Siten suunnitelma muokataan sellaiseksi että se sopii tuotteelle, eri toimijoille ja valitulle hallintamallille. Tavoitteena on, että ohjelmistotuotteen tallennukseen, jakelemiseen ja kehittymiseen liittyvät jakelupaikat, käytännöt ja vastuut ovat yksikäsitteiset.
 
 Tämä kuvaus tarvitaan ohjelmistotuotteille, joiden omistusoikeus siirtyy ohjelmistotalolta tilaajalle (julkinen sektori) ja tilaaja haluaa huolehtia ohjelmistotuotteen jakelemisesta ja kehittymisestä sen elinkaaren aikana. Perinteisesti tilanteessa, jossa omistusoikeus on jäänyt vain ohjelmistotalolle, on ohjelmistotalo itse huolehtinut tuotteenhallinnasta ohjelmiston elinkaaren ajan. Siten nämä määrittelyt tarvitaan, jotta tilaaja voi huolehtia ohjelmiston elinkaarenhallinnasta. Periaatteessa määrittelyt helpottavat myös toimittajan vaihtoa (riippumattomuus ohjelmiston toimittajasta). 
