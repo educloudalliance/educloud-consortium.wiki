@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
 
-Dokumentin tila: draft
-Vastuuhenkilö: Jarkko Moilanen (OKM)
+* Dokumentin tila: draft
+* Vastuuhenkilö: Jarkko Moilanen (OKM)
 
 ## 1. Johdanto
 
