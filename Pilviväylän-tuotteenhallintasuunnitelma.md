@@ -12,8 +12,15 @@ Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan ro
 ## 2. Pilviväylä palvelun tuotteenhallinnan perustiedot
 | Ohjelmiston tiedot | | 
 | ----- | -------- | 
-| **Ohjelmiston nimi** | Pilviväylä / EduCloud |
+| **Ohjelmiston nimi** | Pilviväylä / EduCloud ?  |
 | **Ohjelmiston jakelutapa / asennustapa** | Pilviväylä koostuu useista itsenäisistä palveluista. Asennus ja käyttöönotto erillisen ohjeistuksen mukaan [LINKKI] |
+| **Toteuttavan projektin nimi** | Pilviväylä |
+| **Ensimmäisen version toteutusaikataulu** | Pilotti on valmiina 15.9.2014 |
+| **Ohjelmiston tilaamisesta vastaava organisaatio** |  |
+| **Ensimmäisen version teknisestä toteutuksesta vastaava ohjelmistotalo** | Toteutetaan yritysten ja OKM:n yhteistyönä sekä käyttämällä Demola verkostoa. Vastuu on kuitenkin OKM:llä. |
+| **Julkinen rahoittaja** | OKM |
+| **Ohjelmistotuotteen ja kuvauksien jakelupaikka** | Github |
+| **Hakusana/yksilöivä tunniste jakelupaikassa** | - |
 
 ## 3. Pilviväylä palvelun tuotteenhallinnan roolit ja organisaatiot
 
