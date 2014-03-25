@@ -19,6 +19,7 @@ Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan ro
 | **Ohjelmiston tilaamisesta vastaava organisaatio** |  |
 | **Ensimmäisen version teknisestä toteutuksesta vastaava ohjelmistotalo** | Toteutetaan yritysten ja OKM:n yhteistyönä sekä käyttämällä Demola verkostoa. Vastuu on kuitenkin OKM:llä. |
 | **Julkinen rahoittaja** | OKM |
+| **Yksityiset rahoittajat** | EduTech konsortion jäsenet |
 | **Ohjelmistotuotteen ja kuvauksien jakelupaikka** | Github |
 | **Hakusana/yksilöivä tunniste jakelupaikassa** | - |
 
