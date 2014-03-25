@@ -1,6 +1,6 @@
 Tällä sivulla määritellään Pilviväylä palvelun tuotteenhallinnan roolit ja niihin sisältyvät tehtävät. Kuvaukset ja roolit tarkentuvat kevään/kesän 2014 aikana.
 
-* Dokumentint tila: draft
+* Dokumentin tila: draft
 * Vastuuhenkilö: Jarkko Moilanen (OKM)
 
 
