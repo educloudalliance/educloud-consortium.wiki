@@ -16,6 +16,7 @@ Below are planned cases for 9/2014 pilot, additions might be possible especially
 ![e-Oppi](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/e-oppi.png)
 
 ## Case 2c – Multiplatform Material, Otava
+Coming soon 
 
 ## Case 3a – Office tools with Microsoft Office 365
 ![Microsoft](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/office365.png)
@@ -24,5 +25,7 @@ Below are planned cases for 9/2014 pilot, additions might be possible especially
 ![Google](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/google-docs.png)
 
 ## Case 4 – Library service, Finnea
+
+## Case 5 - ????
 
 NOTE! The above cases are preliminary and might change before the actual pilot. Pilot related companies will do service forging during the Pilot Design Days and jointly create and decide the final pilot use cases. 
