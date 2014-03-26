@@ -19,3 +19,5 @@ Below are planned cases for 9/2014 pilot, additions might be possible especially
 ## Case 3b – Office tools with Google Documents
 
 ## Case 4 – Library service, Finnea
+
+NOTE! The above cases are preliminary and might change before the actual pilot. Pilot related companies will do service forging during the Pilot Design Days and jointly create and decide the final pilot use cases. 
