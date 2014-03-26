@@ -20,6 +20,7 @@ Below are planned cases for 9/2014 pilot, additions might be possible especially
 ![Microsoft](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/office365.png)
 
 ## Case 3b – Office tools with Google Documents
+![Google](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/google-docs.png)
 
 ## Case 4 – Library service, Finnea
 
