@@ -6,3 +6,16 @@ In the pilot, we have invited multiple LMS platform providers to enable wide sco
 
 Below are planned cases for 9/2014 pilot, additions might be possible especially at the first Pilot Design Day 7.4.2014. Cases are formed while keeping diversity in mind. We have include services from variety of companies – small and larger. Some of the cases will not succeed but fails for various reasons and those cases need to be documented as learning from failure for the future.  
 
+## Case 1 – UbiLabs
+
+## Case 2a – Multiplatform Material, Sanoma 
+
+## Case 2b – Multiplatform Material, e-Oppi
+
+## Case 2c – Multiplatform Material, Otava
+
+## Case 3a – Office tools with Microsoft Office 365
+
+## Case 3b – Office tools with Google Documents
+
+## Case 4 – Library service, Finnea
