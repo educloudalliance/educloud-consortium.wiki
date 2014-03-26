@@ -14,3 +14,6 @@ Product management plan is written in Finnish, [you can access it here](https://
 ## Membership
 * [Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)
 * [Consortium membership models](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-membership-models)
+
+## Decision making model
+Decision making model will be described in details in separate page.
