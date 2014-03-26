@@ -2,6 +2,16 @@
 
 Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
 
+## Quick navigation
+
+About Pilviväylä | Project & Community | Setup Guide | Technical Documentation
+-----------------|---------------------|-------------|------------------------
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
+
+## Questions or need help?
+
 ## Product management 
 Product management plan is written in Finnish, [you can access it here](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma). 
 
