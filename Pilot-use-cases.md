@@ -17,6 +17,7 @@ Below are planned cases for 9/2014 pilot, additions might be possible especially
 ## Case 2c – Multiplatform Material, Otava
 
 ## Case 3a – Office tools with Microsoft Office 365
+![Microsoft](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/office365.png)
 
 ## Case 3b – Office tools with Google Documents
 
