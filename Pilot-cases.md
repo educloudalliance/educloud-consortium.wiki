@@ -3,3 +3,6 @@ Autumn pilot cases are introduced on this page. The cases are constructed in co-
 Pilviväylä is a gateway for schools (in this phase) to acquire cloud based applications, learning materials and other services to be utilized in their local LMS. The webstore-alike functions are implemented in independent service labeled as "**Basaar**" 
 
 In the pilot, we have invited multiple LMS platform providers to enable wide scope of enduser experiences. Intention is not to make Pilviväylä "compatible" with one LMS. Instead our intention is to enable Pilviväylä and LMS lose integration via APIs.
+
+Below are planned cases for 9/2014 pilot, additions might be possible. Cases are formed while keeping diversity in mind. We have include services from variety of companies – small and larger. Some of the cases will not succeed but fails for various reasons and those cases need to be documented as learning from failure for the future.  
+
