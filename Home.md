@@ -4,7 +4,7 @@ Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
 
 ## Quick navigation
 
-Product management | Roadmap | Organization | Pilot
+Product management | Roadmap | Organization & Decision making | Pilot 2014
 -----------------|---------------------|-------------|------------------------
 foo | foo  | foo
 bar | bar  | bar
