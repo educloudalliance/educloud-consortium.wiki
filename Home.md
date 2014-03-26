@@ -6,3 +6,4 @@ Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
 * [Roadmap to autumn pilot is available](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--Edutech-Consortium)
 * [Pilot cases are here](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)
 * [Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)
+* [Consortium membership models](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-membership-models)
