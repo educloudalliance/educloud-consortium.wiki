@@ -10,6 +10,7 @@ Below are planned cases for 9/2014 pilot, additions might be possible especially
 ![Ubiikki](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/ubiikki.png)
 
 ## Case 2a – Multiplatform Material, Sanoma 
+![Sanoma](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/sanoma.png)
 
 ## Case 2b – Multiplatform Material, e-Oppi
 ![e-Oppi](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/e-oppi.png)
