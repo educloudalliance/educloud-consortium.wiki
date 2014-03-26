@@ -32,4 +32,4 @@ Coming soon
 
 ## Case 5 - ????
 
-NOTE! The above cases are preliminary and might change before the actual pilot. Pilot related companies will do service forging during the Pilot Design Days and jointly create and decide the final pilot use cases. 
+**NOTE! The above cases are preliminary and might change before the actual pilot. Pilot related companies will do service forging during the Pilot Design Days and jointly create and decide the final pilot use cases.** 
