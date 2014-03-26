@@ -7,6 +7,8 @@ Product management plan is written in Finnish, [you can access it here](https://
 
 ## Roadmap for 2-9/2014
 [Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--Edutech-Consortium) is available
-* [Pilot cases are here](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)
+
+## Pilot cases for autumn pilot
+[Pilot cases](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)  are described in separate page 
 * [Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)
 * [Consortium membership models](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-membership-models)
