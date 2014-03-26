@@ -2,7 +2,8 @@
 
 Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
 
-* Product management is written in Finnish, [you can access it here](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma). 
+## Product management 
+Product management plan is written in Finnish, [you can access it here](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma). 
 * [Roadmap to autumn pilot is available](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--Edutech-Consortium)
 * [Pilot cases are here](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)
 * [Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)
