@@ -15,10 +15,6 @@ baz | baz  | baz | zxzx
 ## Questions or need help?
 
 
-
-## Pilot cases for autumn pilot
- are described in separate page 
-
 ## Membership
 * [Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)
 * [Consortium membership models](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-membership-models)
