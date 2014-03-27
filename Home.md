@@ -9,19 +9,15 @@ Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
 Product management | Roadmap | Organization & Decision making | Pilot 2014
 -----------------|---------------------|-------------|------------------------
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Control%20Panel_mirror2.png"/> | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Region%20and%20Language_mirror2.png"/>  | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Administrative%20Tools_mirror2.png"/> | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Task%20Manager%20alt%201_mirror2.png"/>
-[Product management plan [FI]](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma).  | bar  | bar | zxzx
+[Product management plan [FI]](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma).  | [Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--Edutech-Consortium)  | [Pilot cases](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)  | zxzx
 baz | baz  | baz | zxzx
 
 ## Questions or need help?
 
-## Product management 
 
-
-## Roadmap for 2-9/2014
-[Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--Edutech-Consortium) is available
 
 ## Pilot cases for autumn pilot
-[Pilot cases](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)  are described in separate page 
+ are described in separate page 
 
 ## Membership
 * [Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)
