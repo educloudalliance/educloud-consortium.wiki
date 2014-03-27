@@ -8,7 +8,7 @@ Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
 
 Product management | Roadmap | Organization & Decision making | Pilot 2014
 -----------------|---------------------|-------------|------------------------
-<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Control%20Panel_mirror2.png"/> | foo  | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Administrative%20Tools_mirror2.png" style="width:50px;"/> | xzx
+<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Control%20Panel_mirror2.png"/> | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Region%20and%20Language_mirror2.png"/>  | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/REFLECTIVE/Administrative%20Tools_mirror2.png"/> | xzx
 bar | bar  | bar | zxzx
 baz | baz  | baz | zxzx
 
