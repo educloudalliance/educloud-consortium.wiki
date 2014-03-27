@@ -49,20 +49,20 @@ In the first workshop we will focus on [selecting use cases](https://github.com/
 * **Lead:** Gosei Oy
 
 **Invited companies and organizations include:**
-* Peda.net
-* Sanoma
-* Fronter Nordic
-* Haltu Oy
-* Mediamaisteri Group Oy
-* e-Oppi Oy
-* Ubiikki Oy
-* Microsoft
-* Neoxen Oy
-* Mobie Oy
-* Tabletkoulu Oy
-* Otava Kustannus
-* Kansalliskirjasto
-* Itslearning
+* Peda.net [confirmed]
+* Sanoma [confirmed]
+* Fronter Nordic [confirmed]
+* Haltu Oy [confirmed]
+* Mediamaisteri Group Oy [confirmed]
+* e-Oppi Oy [confirmed]
+* Ubiikki Oy [confirmed]
+* Microsoft [confirmed]
+* Neoxen Oy [confirmed]
+* Mobie Oy [confirmed]
+* Tabletkoulu Oy [confirmed]
+* Otava Kustannus [confirmed]
+* Kansalliskirjasto [confirmed]
+* Itslearning [waiting]
 
 ## Pilviväylä Pilot Design Day 2
 **Description:** In the second Pilot Design Day we continue the work started earlier. e-Learning platform providers are expected to identify and invite headmasters from suitable schools, which will be used as platforms for pilot. The use cases and pilot schools are matched at this event. Participating organizatiosn are the same as in Design Day 1 + headmasters. 
