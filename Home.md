@@ -12,11 +12,4 @@ Product management | Future plans | Organization & Decision making | Pilviväyl�
 <ul><li>[Product management plan [FI]](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma)</li></ul>  | <ul><li>[Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium)</li></ul>  | <ul><li>[Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)</li><li>[Consortium membership models](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-membership-models)</li></ul>  | <ul><li>[Pilot cases](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)</li><li>[Pilot companies](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium#pilviv%C3%A4yl%C3%A4-pilot-design-day-1)</li></ul> | baz  | baz | zxzx
 
 ## Questions or need help?
-
-
-## Membership
-* 
-* 
-
-## Decision making model
-Decision making model will be described in details in separate page.
+Contact Jarkko Moilanen (jarkko . moilanen -ät- minedu . fi )
