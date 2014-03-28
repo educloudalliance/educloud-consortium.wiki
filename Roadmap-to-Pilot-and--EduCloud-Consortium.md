@@ -62,7 +62,7 @@ In the first workshop we will focus on [selecting use cases](https://github.com/
 * Tabletkoulu Oy [confirmed]
 * Otava Kustannus [confirmed]
 * Kansalliskirjasto [confirmed]
-* Itslearning [waiting]
+* Itslearning [confirmed]
 
 ## Pilviväylä Pilot Design Day 2
 **Description:** In the second Pilot Design Day we continue the work started earlier. e-Learning platform providers are expected to identify and invite headmasters from suitable schools, which will be used as platforms for pilot. The use cases and pilot schools are matched at this event. Participating organizatiosn are the same as in Design Day 1 + headmasters. 
