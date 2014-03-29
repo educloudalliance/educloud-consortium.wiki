@@ -1,4 +1,4 @@
-![Koulutuksen pilviväylä logo](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png)
+![Koulutuksen pilviväylä logo](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB-consortium.png)
 
 Autumn pilot cases are introduced on this page. The cases are constructed in co-operation with Pilviväylä project team, participating companies and organizations and head masters of pilot involved schools. 
 
