@@ -1,7 +1,5 @@
 # Welcome to the pilvivayla-consortium wiki!
 
-<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
-
 ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB-v2.png)
 
 Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem.
