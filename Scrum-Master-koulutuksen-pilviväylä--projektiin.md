@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB-basaari.png)
+
 Etsimme Scrum Masteria koulutuksen pilviväylä -hankkeen tiiminvetäjäksi kesälle 2014. Scrum Master tulee toimimaan tehtävässään tiiviissä yhteistyössä tuoteomistajan kanssa. Tehtävään valittavalla henkilöllä tulee olla aiempaa kokemusta scrum-tiimissä toimimisesta ja RESTful-rajapintojen suunnittelusta ja toteutuksesta. Lisäksi odotamme hakijoilta osaamista verkkokauppojen implementoinnista ja/tai integroinnista osaksi kokonaisjärjestelmää sekä erinomaisia tiimityötaitoja. Ymmärrys palveluarkkitehtuurimalleista katsotaan eduksi.
 
 Työ alkaa 2.5. ja jatkuu aina syyskuun loppuun saakka. Myös yritykset voivat tarjota sopivaa henkilöä tehtävään, jolloin työ ostetaan alihankintana. Täytämme paikan heti sopivan henkilön löydyttyä, joten lähetäthän hakemuksesi palkkatoiveineen pikaisesti – kuitenkin viimeistään 15.4. Otamme mielellämme vastaan myös referenssejä aiemmista töistä esimerkiksi GitHub-linkkien muodossa.
