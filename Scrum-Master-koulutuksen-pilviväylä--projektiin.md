@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB-basaari.png)
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB-basaar.png)
 
 Etsimme Scrum Masteria koulutuksen pilviväylä -hankkeen tiiminvetäjäksi kesälle 2014. Scrum Master tulee toimimaan tehtävässään tiiviissä yhteistyössä tuoteomistajan kanssa. Tehtävään valittavalla henkilöllä tulee olla aiempaa kokemusta scrum-tiimissä toimimisesta ja RESTful-rajapintojen suunnittelusta ja toteutuksesta. Lisäksi odotamme hakijoilta osaamista verkkokauppojen implementoinnista ja/tai integroinnista osaksi kokonaisjärjestelmää sekä erinomaisia tiimityötaitoja. Ymmärrys palveluarkkitehtuurimalleista katsotaan eduksi.
 
