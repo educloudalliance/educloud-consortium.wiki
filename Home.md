@@ -9,5 +9,8 @@ Product management | Future plans | Organization & Decision making | Pilviväyl�
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Control%20Panel3.png"/> | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Region%20and%20Language3.png"/>  | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Administrative%20Tools3.png"/> | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Task%20Manager%20alt%203.png"/>
 <ul><li>[Product management plan [FI]](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma)</li></ul>  | <ul><li>[Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium)</li></ul>  | <ul><li>[Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)</li><li>[Consortium membership models](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-membership-models)</li><li>Decision making model</li></ul>  | <ul><li>[Pilot cases](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)</li><li>[Pilot companies](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium#pilviv%C3%A4yl%C3%A4-pilot-design-day-1)</li></ul> | baz  | baz | zxzx
 
+## Latest news
+* 
+
 ## Questions or need help?
 Contact Jarkko Moilanen (jarkko . moilanen -ät- minedu . fi )
