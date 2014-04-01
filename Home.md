@@ -11,6 +11,7 @@ Product management | Future plans | Organization & Decision making | Pilviväyl�
 
 ## Latest news
 * 31.3.2014: Looking for Scrum master, [see more in Finnish](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Scrum-Master-koulutuksen-pilviv%C3%A4yl%C3%A4--projektiin)
+* 1.4.2014: [Opettajille tuotetaan opetusmateriaalia pilvipalveluna](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Opettajille-tuotetaan-opetusmateriaalia-pilvipalveluna)
 
 ## Questions or need help?
 Contact Jarkko Moilanen (jarkko . moilanen -ät- minedu . fi )
