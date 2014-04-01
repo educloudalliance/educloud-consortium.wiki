@@ -9,5 +9,7 @@ Koska yhteisöllinen oppimateriaalien kehittäminen on viime vuosina kasvanut va
 Koulutuksen pilviväylä on opettajalle keino etsiä ja ottaa käyttöön uusia opetusmateriaaleja ja opetuksen tukipalveluita. Se ei vaikuta suoraan itse opetustyöhön eikä korvaa esim. oppimisalustoja tai koulun tietojärjestelmiä, vaan toimii itsenäisenä koko ekosysteemin kohtaamis-, hankinta – ja vuorovaikutuspaikkana. Väylästä saatavat materiaalit ovat hyvin monenlaisia koko kurssin kattavasta materiaalipaketista minuutin havainnevideoon. Tavoitteena on, että kaikki saatavilla oleva kotimainen materiaali olisi hankittavissa pilviväylän kautta. Hankinnan jälkeen koulutuksen pilviväylää käytetään materiaalin vertaisarviointiin, keskusteluun ja pedagogisten käytänteiden jakamiseen, mutta itse materiaalin käyttämiseen ei hankinnan jälkeen tarvita koulutuksen pilviväylää. Tavoitteena on, että ensimmäiset pilotit olisivat opettajien käytössä jo ensi syksynä.
 
 Jarkko Moilanen
+
 Koulutuksen pilviväylä -projektin päällikkö 
+
 Opetus- ja kulttuuriministeriö
