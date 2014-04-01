@@ -10,8 +10,9 @@ Product management | Future plans | Organization & Decision making | Pilviväyl�
 <ul><li>[Product management plan [FI]](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4n-tuotteenhallintasuunnitelma)</li></ul>  | <ul><li>[Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium)</li></ul>  | <ul><li>[Consortium members](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-Members)</li><li>[Consortium membership models](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-membership-models)</li><li>Decision making model</li></ul>  | <ul><li>[Pilot cases](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilot-use-cases-%5Bpreliminary%5D)</li><li>[Pilot companies](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium#pilviv%C3%A4yl%C3%A4-pilot-design-day-1)</li></ul> | baz  | baz | zxzx
 
 ## Latest news
-* 31.3.2014: Looking for Scrum master, [see more in Finnish](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Scrum-Master-koulutuksen-pilviv%C3%A4yl%C3%A4--projektiin)
 * 1.4.2014: [Opettajille tuotetaan opetusmateriaalia pilvipalveluna](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Opettajille-tuotetaan-opetusmateriaalia-pilvipalveluna)
+* 31.3.2014: Looking for Scrum master, [see more in Finnish](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Scrum-Master-koulutuksen-pilviv%C3%A4yl%C3%A4--projektiin)
+
 
 ## Questions or need help?
 Contact Jarkko Moilanen (jarkko . moilanen -ät- minedu . fi )
