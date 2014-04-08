@@ -1,4 +1,4 @@
-![Ryhmätyö-canvas](https://www.dropbox.com/s/lslgd7b4g67yccl/consortium_ryhm%C3%A4ty%C3%B6_1.jpg)
+![Ryhmätyö-canvas](https://dl.dropboxusercontent.com/s/lslgd7b4g67yccl/consortium_ryhm%C3%A4ty%C3%B6_1.jpg?dl=1&token_hash=AAE8XtLa56_mWO-lqKiHCUWZiVX0XXvYl8D8Jn0O-PFuXQ)
 
 ## Opettajan toiminta (scopena kurssin järjestäminen)
 
