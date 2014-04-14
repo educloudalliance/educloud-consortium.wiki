@@ -27,6 +27,16 @@ Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan ro
 
 Tässä kappaleessa kiinnitetään valitun hallintamallin mukaiset roolit organisaatioihin ja henkilöihin. Ohjausryhmä päättää mahdolliset muutokset organisointiin.
 
+| Rooli | Nimi / organisaatio | 
+| ----- | -------- | 
+| **Palvelun omistaja** |   |
+| **Tuotetta hallinnoivan yhteisön nimi ja rakenne** |  |
+| **Tuotepäällikkö** | Opetus- ja kulttuuriministeriö (OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
+| **Avoimuuden edunvalvoja** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
+| **Jakelupaikan ylläpitäjäorganisaatio ja yhteyshenkilöt** |  |
+| **Integraattori (ohjelmistotalo)** | |
+| **Räätälöinti- ja käyttöönottopalveluja tarjoava ohjelmistotalo** | |
+
 ## 4. Pilviväylä palvelun elinkaarenhallinta
 
 ## 5. Pilviväylä palvelun tuotteenhallinnan rahoituksen käytännöt
