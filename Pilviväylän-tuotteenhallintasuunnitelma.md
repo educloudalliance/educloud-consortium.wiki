@@ -25,6 +25,8 @@ Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan ro
 
 ## 3. Pilviväylä palvelun tuotteenhallinnan roolit ja organisaatiot
 
+Tässä kappaleessa kiinnitetään valitun hallintamallin mukaiset roolit organisaatioihin ja henkilöihin. Ohjausryhmä päättää mahdolliset muutokset organisointiin.
+
 ## 4. Pilviväylä palvelun elinkaarenhallinta
 
 ## 5. Pilviväylä palvelun tuotteenhallinnan rahoituksen käytännöt
