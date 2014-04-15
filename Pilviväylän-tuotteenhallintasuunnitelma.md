@@ -22,19 +22,21 @@ As an appendix of this document there are the description of roles [product mana
 | **Unique identifier in repository (that can be used to find the code / document)** | - |
 
 
-## 3. Pilviväylä palvelun tuotteenhallinnan roolit ja organisaatiot
+## 3. Pilviväylä service – roles and organisations for product management
 
-Tässä kappaleessa kiinnitetään valitun hallintamallin mukaiset roolit organisaatioihin ja henkilöihin. Ohjausryhmä päättää mahdolliset muutokset organisointiin.
+This section defines organisations and persons for roles. The management group decides any changes in the roles and organization.
 
-| Rooli | Nimi / organisaatio | 
+| Role | Name / Organisation | 
 | ----- | -------- | 
-| **Palvelun omistaja** |   |
-| **Tuotetta hallinnoivan yhteisön nimi ja rakenne** |  |
-| **Tuotepäällikkö** | Opetus- ja kulttuuriministeriö (OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
-| **Avoimuuden edunvalvoja** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
-| **Jakelupaikan ylläpitäjäorganisaatio ja yhteyshenkilöt** |  |
-| **Integraattori (ohjelmistotalo)** | |
-| **Räätälöinti- ja käyttöönottopalveluja tarjoava ohjelmistotalo** | |
+| **Owner** |   |
+| **Community name and structure ** |  |
+| **Management group** |  |
+| **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
+| **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
+| **Jakelupaikan ylläpitäjäorganisaatio ja yhteyshenkilöt ** |  |
+| **Integrator** | |
+| **Organisations that provide deployment support** | Relevant in this case or not ? |
+
 
 ## 4. Pilviväylä palvelun elinkaarenhallinta
 
