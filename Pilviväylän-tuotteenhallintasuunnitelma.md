@@ -16,7 +16,7 @@ As an appendix of this document there are the description of roles [product mana
 | **Schedule for 1st version** | Pilot is ready 15.9.2014 |
 | **Organisation that orders the service** |  |
 | **Organisation that implements the service** | Companies and the Ministry of Education and Culture will implement the service in cooperation using Demola network. Ministry of Education has the responsibility about the service. |
-| **Public funding** | OKM |
+| **Public funding** | Ministry of Education and Culture, OKM |
 | **Private funding** | Members of EduTech consortium. |
 | **Repository for code and documentation** | Github |
 | **Unique identifier in repository (that can be used to find the code / document)** | - |
