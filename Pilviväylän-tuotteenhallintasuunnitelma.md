@@ -15,7 +15,7 @@ As an appendix of this document there are the description of roles [product mana
 | **Project name** | Pilviväylä |
 | **Schedule for 1st version** | Pilot is ready 15.9.2014 |
 | **Organisation that orders the service** |  |
-| **Organisation that implements the service** | Companies and the Ministry of Education will implement the service in cooperation using Demola network. Ministry of Education has the responsibility about the service. |
+| **Organisation that implements the service** | Companies and the Ministry of Education and Culture will implement the service in cooperation using Demola network. Ministry of Education has the responsibility about the service. |
 | **Public funding** | OKM |
 | **Private funding** | Members of EduTech consortium. |
 | **Repository for code and documentation** | Github |
@@ -31,7 +31,7 @@ This section defines organisations and persons for roles. The management group d
 | **Owner** |   |
 | **Community name and structure** |  |
 | **Management group** |  |
-| **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
+| **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
 | **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
 | **Administrator (repository)** |  |
 | **Integrator** | |
