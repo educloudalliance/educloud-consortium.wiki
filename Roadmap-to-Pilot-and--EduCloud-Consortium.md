@@ -26,14 +26,14 @@ In the first workshop we have two topics to discuss and make needed decisions:
 If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]. COSS will keep public track of companies involved. 
 
 * **Date & Time:** 9.5.2014.  
-* **Location:** Sitra?. Details will be sent by email. 
+* **Location:** Sitra, Itämerentori 2. 
 * **Lead:** VTT
 
 
 ## Consortium Workshop 2
 **Description:** In the 2nd workshop we continue working with the product management plan and consortium framework. Acting Product manager (Jarkko Moilanen) will present the adjusted product management documentation. COSS personnel will present the adjusted consortium framework. At the end of this workshop we should have accepted versions of both documents, in which all consortium participants are ready to commit.  
 * **Date & time:** 19.5.2014
-* **Location:** Tampere?. Details will be sent by email. 
+* **Location:** Sitra, Itämerentori 2. 
 * **Lead:** VTT
 
 ## Official announcements
@@ -80,9 +80,9 @@ In the first workshop we will focus on [selecting use cases](https://github.com/
 
 ## X-Road Pilot Day 
 **Description:** Day long X-road education. Instructor from Estonia. This is for organizations involved in Pilviväylä pilot in september. Participants are invited to the event by email. Primary participants are the organizations related to pilot. Event is organized by CSC/Aktors.ee.  
-* This will be organized either 28.4.2014 or 29.4.2014. Date will be fixed later and corrected here too. 
+* This will be organized in May. Date will be fixed later and announced here too. 
 * **Date & time:** TBD
-* **Location:** Helsinki, CSC facilities.  
+* **Location:** Espoo, CSC facilities.  
 * **Lead:** CSC/Aktors.ee
 
 ## Demola Summer Start
