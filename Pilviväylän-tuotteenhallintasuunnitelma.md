@@ -8,7 +8,7 @@ This document describes Pilviväylä –service’s product management plan. Pil
 As an appendix of this document there are the description of roles [product management roles and tasks](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Appendix 1) and [overview of product management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Appendix 2).  
 
 ## 2. Pilviväylä service – product management basic information
-| Basic information | | 
+| Basic information || 
 | ----- | -------- | 
 | **Service name** | Pilviväylä / EduCloud ?  |
 | **Services distribution / installation** | Pilviväylä consists of a number of independent services. Installation and deployment according to separate guidelines [LINK] |
