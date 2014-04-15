@@ -3,25 +3,24 @@
 * Dokumentin tila: draft
 * Vastuuhenkilö: Jarkko Moilanen (OKM)
 
-## 1. Johdanto
+## 1. Introduction
+This document describes Pilviväylä –service’s product management plan. Pilviväylä Management Group (EduCloud Steering Group) decides on changes to the document, and maintains this document.
+As an appendix of this document there are the description of roles [product management roles and tasks](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Appendix 1) and [overview of product management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Appendix 2).  
 
-Tämä dokumentti kuvaa Pilviväylä palvelun tuotteenhallintasuunnitelman. Pilviväylän –johtoryhmä (EduCloud Steering Group) päättää tämän dokumentin muutoksista ja ylläpitää tätä dokumenttia. 
-
-Tämän dokumentin liitteenä taustamateriaalina on kuvaus [tuotteenhallinnan rooleista ja niiden tehtävistä](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Liite 1) sekä [tuotteenhallinnan yleiskuvaus](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Liite 2).  
-
-## 2. Pilviväylä palvelun tuotteenhallinnan perustiedot
-| Ohjelmiston tiedot | | 
+## 2. Pilviväylä service – product management basic information
+| Basic information | | 
 | ----- | -------- | 
-| **Ohjelmiston nimi** | Pilviväylä / EduCloud ?  |
-| **Ohjelmiston jakelutapa / asennustapa** | Pilviväylä koostuu useista itsenäisistä palveluista. Asennus ja käyttöönotto erillisen ohjeistuksen mukaan [LINKKI] |
-| **Toteuttavan projektin nimi** | Pilviväylä |
-| **Ensimmäisen version toteutusaikataulu** | Pilotti on valmiina 15.9.2014 |
-| **Ohjelmiston tilaamisesta vastaava organisaatio** |  |
-| **Ensimmäisen version teknisestä toteutuksesta vastaava ohjelmistotalo** | Toteutetaan yritysten ja OKM:n yhteistyönä sekä käyttämällä Demola verkostoa. Vastuu on kuitenkin OKM:llä. |
-| **Julkinen rahoittaja** | OKM |
-| **Yksityiset rahoittajat** | EduTech konsortion jäsenet |
-| **Ohjelmistotuotteen ja kuvauksien jakelupaikka** | Github |
-| **Hakusana/yksilöivä tunniste jakelupaikassa** | - |
+| **Service name** | Pilviväylä / EduCloud ?  |
+| **Services distribution / installation** | Pilviväylä consists of a number of independent services. Installation and deployment according to separate guidelines [LINK] |
+| **Project name** | Pilviväylä |
+| **Schedule for 1st version** | Pilot is ready 15.9.2014 |
+| **Organisation that orders the service** |  |
+| **Organisation that implements the service** | Companies and the Ministry of Education will implement the service in cooperation using Demola network. Ministry of Education has the responsibility about the service. |
+| **Public funding** | OKM |
+| **Private funding** | Members of EduTech consortium. |
+| **Repository for code and documentation** | Github |
+| **Unique identifier in repository (that can be used to find the code / document)** | - |
+
 
 ## 3. Pilviväylä palvelun tuotteenhallinnan roolit ja organisaatiot
 
