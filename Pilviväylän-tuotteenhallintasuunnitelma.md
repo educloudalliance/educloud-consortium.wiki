@@ -29,11 +29,11 @@ This section defines organisations and persons for roles. The management group d
 | Role | Name / Organisation | 
 | ----- | -------- | 
 | **Owner** |   |
-| **Community name and structure ** |  |
+| **Community name and structure** |  |
 | **Management group** |  |
 | **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
 | **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
-| **Jakelupaikan ylläpitäjäorganisaatio ja yhteyshenkilöt ** |  |
+| **Administrator (repository)** |  |
 | **Integrator** | |
 | **Organisations that provide deployment support** | Relevant in this case or not ? |
 
