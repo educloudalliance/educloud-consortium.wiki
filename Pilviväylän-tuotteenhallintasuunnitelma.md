@@ -48,11 +48,11 @@ This section describes activities of life cycle management.
 | **Steering group** | Steering group decides on meeting schedule, participants, meeting practices and decision making rules (e.g. if decision making by e-mails are allowed). Meeting invitations will be sent by Product Manager. Secretary of the meetings will be Product Manager.|
 | **Agenda of developer community meetings** | The expertise of Developer community will be utilised in workshops, whose results can be used in the development of Pilviväylä. |
 | **Agenda of steering group meetings** | Steering Group mandates Product Manager. Steering Group is responsible for updating the product management plan. Product Manager shall inform Steering Group of all issues come up. Steering Group decides on new features in a way that Pilviväylä will support customer organisations. Steering Group controls the progress of the development work. |
-| **Release planning** | aaa |
-| **Proposing change requests** | aaa |
-| **Processing change requests** | aaa |
-| **Deciding on change requests** | aaa |
-| **Implementing change requests** | aaa |
+| **Release planning** | Steering Group decides on release planning. A new release consists of the source code and related documentation. Agile development method is used, XX acts as Product Owner. |
+| **Proposing change requests** | Product Manager delivers change requests to Steering Group. Change requests shall be clarified and complemented prior to the meeting of Developer community or Steering Group. Product Manager takes care of documenting change requests in the pre-agreed repository. |
+| **Processing change requests** | Ohjausryhmän jäsenet tuovat muutospyynnöt ryhmän käsiteltäväksi (edellä sanottiin, että tuotepäällikkö????). Tuotepäällikkö valmistelee muutosehdotuksen niiden pohjalta. |
+| **Deciding on change requests** | Ohjausryhmä antaa puitteet (???), joiden mukaan Tuotepäällikkö voi tehdä päätöksiä toteutukseen otettavista ominaisuuksista. Puitteiden (???) ulkopuolisten ominaisuuksien toteutuksesta päättää ohjausryhmä. |
+| **Implementing change requests** | Competitive bidding based on the definitions will be organised. An implementation project will be started. Product Manager will act as Project Manager. |
 | **Version control** | aaa |
 | **Accepting and introducing a new version** | aaa |
 | **Urgent error correction to the main version** | aaa |
