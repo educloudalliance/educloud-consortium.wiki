@@ -38,11 +38,11 @@ This section defines organisations and persons for roles. The management group d
 | **Organisations that provide deployment support** | Relevant in this case or not ? |
 
 
-## 4. Pilviväylä palvelun elinkaarenhallinta
+## 4. Pilviväylä service – life cycle management
 
-## 5. Pilviväylä palvelun tuotteenhallinnan rahoituksen käytännöt
+## 5. Pilviväylä service - financing practices of product management
 
-## 6. Pilviväylä palvelun dokumentaatio
+## 6. Pilviväylä service - documentation
 
 
 Liite 1: [Tuotteenhallinnan roolit ja niiden tehtävät ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t)
