@@ -45,9 +45,9 @@ This section describes activities of life cycle management.
 | Activity | Description | 
 | ----- | -------- | 
 | **Developer community** | Developer community works by using tools of social media. Developer community meets when needed.|
-| **Steering group** | Steering group decides on meeting schedule, participants, meeting practices and decision making rules (e.g. if decision making by e-mails are allowed). Meeting invitations are sent by Product Manager. Secretary of the meetings is Product Manager.|
-| **Agenda of developer community meetings** | aaa |
-| **Agenda of steering group meetings** | aaa |
+| **Steering group** | Steering group decides on meeting schedule, participants, meeting practices and decision making rules (e.g. if decision making by e-mails are allowed). Meeting invitations will be sent by Product Manager. Secretary of the meetings will be Product Manager.|
+| **Agenda of developer community meetings** | The expertise of Developer community will be utilised in workshops, whose results can be used in the development of Pilviväylä. |
+| **Agenda of steering group meetings** | Steering Group mandates Product Manager. Steering Group is responsible for updating the product management plan. Product Manager shall inform Steering Group of all issues come up. Steering Group decides on new features in a way that Pilviväylä will support customer organisations. Steering Group controls the progress of the development work. |
 | **Release planning** | aaa |
 | **Proposing change requests** | aaa |
 | **Processing change requests** | aaa |
