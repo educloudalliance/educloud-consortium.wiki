@@ -59,6 +59,21 @@ This section describes activities of life cycle management.
 
 ## 5. Pilviväylä service - financing practices of product management
 
+This section describes how financing practices could be arranged after releasing the first basic version of the service.
+
+| Role / Activity | Financing | 
+| ----- | -------- | 
+| **Product Manager** |   |
+| **Trustee (openness)** |  |
+| **Integrator** |  |
+| **Delivering** |  |
+| **Developing new features** |  |
+| **Corrected version** |  |
+| **Splitting financing** | |
+| **Tailored version and its introduction** | |
+| **Participation in community activities** | |
+| **Entrance of a new customer** | |
+
 ## 6. Pilviväylä service - documentation
 
 
