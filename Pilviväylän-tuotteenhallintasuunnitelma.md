@@ -44,14 +44,18 @@ This section describes activities of life cycle management.
 
 | Activity | Description | 
 | ----- | -------- | 
-| **Owner** |   |
-| **Community name and structure** |  |
-| **Management group** |  |
-| **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
-| **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
-| **Administrator (repository)** |  |
-| **Integrator** | |
-| **Organisations that provide deployment support** | Relevant in this case or not ? |
+| **Developer community** | aaa |
+| **Steering group** | aaa |
+| **Agenda of developer community meetings** | aaa |
+| **Agenda of steering group meetings** | aaa |
+| **Release planning** | aaa |
+| **Proposing change requests** | aaa |
+| **Processing change requests** | aaa |
+| **Deciding change requests** | aaa |
+| **Implementing change requests** | aaa |
+| **Version control** | aaa |
+| **Accepting and introducing a new version** | aaa |
+| **Urgent error correction to the main version** | aaa |
 
 ## 5. Pilviväylä service - financing practices of product management
 
