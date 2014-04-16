@@ -53,9 +53,9 @@ This section describes activities of life cycle management.
 | **Processing change requests** | Ohjausryhmän jäsenet tuovat muutospyynnöt ryhmän käsiteltäväksi (edellä sanottiin, että tuotepäällikkö????). Tuotepäällikkö valmistelee muutosehdotuksen niiden pohjalta. |
 | **Deciding on change requests** | Ohjausryhmä antaa puitteet (???), joiden mukaan Tuotepäällikkö voi tehdä päätöksiä toteutukseen otettavista ominaisuuksista. Puitteiden (???) ulkopuolisten ominaisuuksien toteutuksesta päättää ohjausryhmä. |
 | **Implementing change requests** | Competitive bidding based on the definitions will be organised. An implementation project will be started. Product Manager will act as Project Manager. |
-| **Version control** | aaa |
-| **Accepting and introducing a new version** | aaa |
-| **Urgent error correction to the main version** | aaa |
+| **Version control** | Version control of source code and releases is managed in GitHub. Source code is open and no limitations set for delivering it. |
+| **Accepting and introducing a new version** | New releases can be tested by Developer Community. Acceptance testing will be coordinated by Product Manager. Steering Group will accept releases for production. Steering Group members will inform about new releases using their own channels. |
+| **Urgent error correction to the main version** | Product Manager will coordinate urgent error corrections. |
 
 ## 5. Pilviväylä service - financing practices of product management
 
