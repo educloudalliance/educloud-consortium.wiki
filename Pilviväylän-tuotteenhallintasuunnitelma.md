@@ -44,14 +44,14 @@ This section describes activities of life cycle management.
 
 | Activity | Description | 
 | ----- | -------- | 
-| **Developer community** | aaa |
-| **Steering group** | aaa |
+| **Developer community** | Developer community works by using tools of social media. Developer community meets when needed.|
+| **Steering group** | Steering group decides on meeting schedule, participants, meeting practices and decision making rules (e.g. if decision making by e-mails are allowed). Meeting invitations are sent by Product Manager. Secretary of the meetings is Product Manager.|
 | **Agenda of developer community meetings** | aaa |
 | **Agenda of steering group meetings** | aaa |
 | **Release planning** | aaa |
 | **Proposing change requests** | aaa |
 | **Processing change requests** | aaa |
-| **Deciding change requests** | aaa |
+| **Deciding on change requests** | aaa |
 | **Implementing change requests** | aaa |
 | **Version control** | aaa |
 | **Accepting and introducing a new version** | aaa |
