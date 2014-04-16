@@ -40,6 +40,19 @@ This section defines organisations and persons for roles. The management group d
 
 ## 4. Pilviväylä service – life cycle management
 
+This section describes activities of life cycle management.
+
+| Activity | Description | 
+| ----- | -------- | 
+| **Owner** |   |
+| **Community name and structure** |  |
+| **Management group** |  |
+| **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
+| **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
+| **Administrator (repository)** |  |
+| **Integrator** | |
+| **Organisations that provide deployment support** | Relevant in this case or not ? |
+
 ## 5. Pilviväylä service - financing practices of product management
 
 ## 6. Pilviväylä service - documentation
