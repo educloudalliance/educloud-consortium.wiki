@@ -66,22 +66,22 @@ This section describes how financing practices could be arranged after releasing
 | **Product Manager** |   |
 | **Trustee (openness)** |  |
 | **Integrator** |  |
-| **Delivering** |  |
+| **Maintaining repository** |  |
 | **Developing new features** |  |
-| **Corrected version** |  |
+| **Correcting defects** |  |
 | **Splitting financing** | |
-| **Tailored version and its introduction** | |
+| **Tailoring customer specific version** | |
 | **Participation in community activities** | |
 | **Entrance of a new customer** | |
 
 ## 6. Pilviväylä service - documentation
 
-This section describes how documentation of the product/service will be managed.
+This section describes how Pilviväylä documentation will be managed.
 
 | Document | Name | 
 | ----- | -------- | 
 | **Functional description** |   |
-| **Administrator's guide** |  |
+| **Main user's guide** |  |
 | **Installation guide & environment** |  |
 | **Developer's guide** |  |
 | **Database description** |  |
