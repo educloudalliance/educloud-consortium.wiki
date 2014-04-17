@@ -78,12 +78,12 @@ This section describes how financing practices could be arranged after releasing
 
 | Document | Name | 
 | ----- | -------- | 
-| **Ohjelmiston toiminnallinen kuvaus** |   |
-| **Trustee (openness)** |  |
-| **Integrator** |  |
-| **Delivering** |  |
-| **Developing new features** |  |
-| **Corrected version** |  |
+| **Functional description** |   |
+| **Administrator's guide** |  |
+| **Installation guide & environment** |  |
+| **Developer's guide** |  |
+| **Database description** |  |
+| **Service guide** |  |
 
 
 Liite 1: [Tuotteenhallinnan roolit ja niiden tehtävät ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t)
