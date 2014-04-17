@@ -85,6 +85,13 @@ This section describes how financing practices could be arranged after releasing
 | **Database description** |  |
 | **Service guide** |  |
 
+Description of maintenance of meta data, source code and documentation:
+
+| Maintenance task | Responsibility | 
+| ----- | -------- | 
+| **Saving and maintaining meta data** |   |
+| **Saving and maintaining source code** |  |
+| **Saving and maintaining documentation** |  |
 
 Liite 1: [Tuotteenhallinnan roolit ja niiden tehtävät ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t)
 
