@@ -78,7 +78,7 @@ This section describes how financing practices could be arranged after releasing
 
 This section describes how Pilviväylä documentation will be managed.
 
-| Document | Name | 
+| Document | Name | Name | 
 | ----- | -------- | 
 | **Functional description** |   |
 | **Main user's guide** |  |
