@@ -76,18 +76,18 @@ This section describes how financing practices could be arranged after releasing
 
 ## 6. Pilviväylä service - documentation
 
-| Document | Name | Location |
-| ----- | -------- |   |
-| **Product Manager** |   |  |
-| **Trustee (openness)** |  |  |
-| **Integrator** |  |  |
-| **Delivering** |  |  |
-| **Developing new features** |  |  |
-| **Corrected version** |  |  |
-| **Splitting financing** | |  |
-| **Tailored version and its introduction** | |  |
-| **Participation in community activities** | |  |
-| **Entrance of a new customer** | |  |
+| Document | Name | 
+| ----- | -------- | 
+| **Product Manager** |   |
+| **Trustee (openness)** |  |
+| **Integrator** |  |
+| **Delivering** |  |
+| **Developing new features** |  |
+| **Corrected version** |  |
+| **Splitting financing** | |
+| **Tailored version and its introduction** | |
+| **Participation in community activities** | |
+| **Entrance of a new customer** | |
 
 Liite 1: [Tuotteenhallinnan roolit ja niiden tehtävät ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t)
 
