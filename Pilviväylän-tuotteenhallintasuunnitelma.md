@@ -76,6 +76,8 @@ This section describes how financing practices could be arranged after releasing
 
 ## 6. Pilviväylä service - documentation
 
+This section describes how documentation of the product/service will be managed.
+
 | Document | Name | 
 | ----- | -------- | 
 | **Functional description** |   |
@@ -93,6 +95,6 @@ Description of maintenance of meta data, source code and documentation:
 | **Saving and maintaining source code** |  |
 | **Saving and maintaining documentation** |  |
 
-Liite 1: [Tuotteenhallinnan roolit ja niiden tehtävät ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t)
+Liite 1: [Role descriptions of Product Management ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t)
 
-Liite 2: [Tuotteenhallinnan yleiskuvaus](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus)
+Liite 2: [General description of Product Management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus)
