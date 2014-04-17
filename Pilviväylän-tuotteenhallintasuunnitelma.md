@@ -5,7 +5,7 @@
 
 ## 1. Introduction
 This document describes Pilviväylä –service’s product management plan. Pilviväylä Management Group (EduCloud Steering Group) decides on changes to the document, and maintains this document.
-As an appendix of this document there are the description of roles [product management roles and tasks](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Appendix 1) and [overview of product management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Appendix 2).  
+As an appendix of this document there are the description of roles [role descriptions of product management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Appendix 1) and [overview of product management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Appendix 2).  
 
 ## 2. Pilviväylä service – product management basic information
 | Basic information || 
@@ -97,4 +97,4 @@ Description of maintenance of meta data, source code and documentation:
 
 Liite 1: [Role descriptions of Product Management ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t)
 
-Liite 2: [General description of Product Management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus)
+Liite 2: [Overview of Product Management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus)
