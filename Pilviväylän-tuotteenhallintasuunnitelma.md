@@ -76,7 +76,7 @@ This section describes how financing practices could be arranged after releasing
 
 ## 6. Pilviväylä service - documentation
 
-| Document | Name | Location |
+| Document | Name | Location
 | ----- | -------- | 
 | **Product Manager** |   |
 | **Trustee (openness)** |  |
