@@ -78,14 +78,14 @@ This section describes how financing practices could be arranged after releasing
 
 This section describes how Pilviväylä documentation will be managed.
 
-| Document | Name | 
-| ----- | -------- | 
-| **Functional description** |   |
-| **Main user's guide** |  |
-| **Installation guide & environment** |  |
-| **Developer's guide** |  |
-| **Database description** |  |
-| **Service guide** |  |
+| Document | Name |    |
+| ----- | -------- |    |
+| **Functional description** |   |   |
+| **Main user's guide** |  |   |
+| **Installation guide & environment** |  |   |
+| **Developer's guide** |  |   |
+| **Database description** |  |   |
+| **Service guide** |  |   |
 
 Description of maintenance of meta data, source code and documentation:
 
