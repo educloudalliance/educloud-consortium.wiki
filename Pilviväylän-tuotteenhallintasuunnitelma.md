@@ -7,7 +7,7 @@
 This document describes Pilviväylä –service’s product management plan. Pilviväylä Management Group (EduCloud Steering Group) decides on changes to the document, and maintains this document.
 As an appendix of this document there are the description of roles [role descriptions of product management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-roolit-ja-niiden-teht%C3%A4v%C3%A4t) (Appendix 1) and [overview of product management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Tuotteenhallinnan-yleiskuvaus) (Appendix 2).  
 
-## 2. Pilviväylä service – product management basic information
+## 2. Pilviväylä service – basic information
 | Basic information || 
 | ----- | -------- | 
 | **Service name** | Pilviväylä / EduCloud ?  |
@@ -22,7 +22,7 @@ As an appendix of this document there are the description of roles [role descrip
 | **Unique identifier in repository (that can be used to find the code / document)** | - |
 
 
-## 3. Pilviväylä service – roles and organisations for product management
+## 3. Pilviväylä service – roles and organisations
 
 This section defines organisations and persons for roles. The management group decides any changes in the roles and organization.
 
@@ -57,7 +57,7 @@ This section describes activities of life cycle management.
 | **Accepting and introducing a new version** | New releases can be tested by Developer Community. Acceptance testing will be coordinated by Product Manager. Steering Group will accept releases for production. Steering Group members will inform about new releases using their own channels. |
 | **Urgent error correction to the main version** | Product Manager will coordinate urgent error corrections. |
 
-## 5. Pilviväylä service - financing practices of product management
+## 5. Pilviväylä service - financing practices
 
 This section describes how financing practices could be arranged after releasing the first basic version of the service.
 
