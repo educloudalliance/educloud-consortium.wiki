@@ -83,8 +83,8 @@ This section describes how Pilviväylä documentation will be managed.
 | **Functional description** |   |   |
 | **Main user's guide** |  |   |
 | **Installation guide & environment** |  |   |
-| **Developer's guide** |  | https://confluence.csc.fi/display/PILVIVAYLA/Development+guidelines  |
-| **Database description** |  | https://confluence.csc.fi/pages/viewpage.action?pageId=37815138  |
+| **Developer's guide** | Development guidelines | https://confluence.csc.fi/display/PILVIVAYLA/Development+guidelines  |
+| **Database description** | Pilviväylä architecture and services | https://confluence.csc.fi/pages/viewpage.action?pageId=37815138  |
 | **Service guide** |  |   |
 
 Description of maintenance of meta data, source code and documentation:
