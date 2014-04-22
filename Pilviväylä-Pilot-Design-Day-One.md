@@ -6,4 +6,4 @@ Participants were divided to groups and links to results of each group are below
 * [Group 2 results, in English](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-ryhmätyö-model-2)
 * Group 3 results
 * Group 4 results
-* Group 5 results
+* [Group 5 results, in Finnish] (https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Group-5-results)
