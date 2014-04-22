@@ -30,7 +30,7 @@ This section defines organisations and persons for roles. The management group d
 | ----- | -------- | 
 | **Owner** |   |
 | **Name and structure of Community** |  |
-| **Management group** |  |
+| **Management Group / Steering Group** |  |
 | **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
 | **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
 | **Administrator (repository)** |  |
@@ -50,7 +50,7 @@ This section describes activities of life cycle management.
 | **Agenda of steering group meetings** | Steering Group mandates Product Manager. Steering Group is responsible for updating the product management plan. Product Manager shall inform Steering Group of all issues come up. Steering Group decides on new features in a way that Pilviväylä will support customer organisations. Steering Group controls the progress of the development work. |
 | **Release planning** | Steering Group decides on release planning. A new release consists of the source code and related documentation. Agile development method is used, XX acts as Product Owner. |
 | **Proposing change requests** | Product Manager delivers change requests to Steering Group. Change requests shall be clarified and complemented prior to the meeting of Developer community or Steering Group. Product Manager takes care of documenting change requests in the pre-agreed repository. |
-| **Processing change requests** | Ohjausryhmän jäsenet tuovat muutospyynnöt ryhmän käsiteltäväksi (edellä sanottiin, että tuotepäällikkö????). Tuotepäällikkö valmistelee muutosehdotuksen niiden pohjalta. |
+| **Processing change requests** | Product manager prepares a proposal for Steering Group based on change requests. |
 | **Deciding on change requests** | Steering Group mandates Product Manager's field of activities (i.e. which kinds of features / change requests will be implemented based on Product Manager's decision). Implementation of other kinds of features will be decided by Steering Group. |
 | **Implementing change requests** | Competitive bidding based on the definitions will be organised. An implementation project will be started. Product Manager will act as Project Manager. |
 | **Version control** | Version control of source code and releases is managed in GitHub. Source code is open and no limitations set for delivering it. |
