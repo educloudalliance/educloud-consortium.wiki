@@ -34,3 +34,6 @@ _Pilviväylässä_
 _-*suositusohjelma_
 _-*vertaisarviointi_
 _-*some-, yms rajapinnat_
+
+
+![Canvas from design day 1](https://www.dropbox.com/s/wx2025q7nvqm5p2/Pilvivayla_case_opetus.jpg)
