@@ -61,6 +61,7 @@ Companies and communities can join the consortium as per the following membershi
 Those interested in joining the consortium are to contact either Jarkko Moilanen or Timo Väliharju by May 5. Contact information can be found at the end of the invitation.
 
 The following information is needed in writing from each member organization:
+
 1. * The complete name of the organization
 1. * Invoicing address
 1. * VAT identification number
