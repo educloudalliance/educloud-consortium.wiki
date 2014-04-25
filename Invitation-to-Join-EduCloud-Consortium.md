@@ -54,7 +54,7 @@ Companies and communities can join the consortium as per the following membershi
 * Price: 10 000 €
 
 **8. Others**
-*Price: 10 000 €
+* Price: 10 000 €
 
 
 ## How to join?
@@ -62,11 +62,11 @@ Those interested in joining the consortium are to contact either Jarkko Moilanen
 
 The following information is needed in writing from each member organization:
 
-1. * The complete name of the organization
-1. * Invoicing address
-1. * VAT identification number
-1. * Membership model (see the above chart, we reserve the right to changes)
-1. * Name, email address and phone number of a contact person
+1. The complete name of the organization
+1. Invoicing address
+1. VAT identification number
+1. Membership model (see the above chart, we reserve the right to changes)
+1. Name, email address and phone number of a contact person
 
 
 ## Contact Information
