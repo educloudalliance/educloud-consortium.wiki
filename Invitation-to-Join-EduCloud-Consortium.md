@@ -46,7 +46,7 @@ Companies and communities can join the consortium as per the following membershi
 
 **5. Central organizations and trade unions**
 * National central organizations and trade unions such as VKL (The Federation of the Finnish Media Industry), AKAVA (The Confederation of Unions for Professional and Managerial Staff in Finland),  SAK (The Central Organisation of Finnish Trade Unions), OAJ (Trade Union of Education in Finland) etc.
-*Price: 100 000 €
+* Price: 100 000 €
 
 **6. Institutes of higher education**
 * Universities, universities of applied sciences and other parallel communities including non-formal education
