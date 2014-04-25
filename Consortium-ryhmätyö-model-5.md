@@ -5,7 +5,12 @@ Pekka Puhakka / SanomaPro
 Fredrik Rahka / Kustannusosakeyhtiö Otava
 n.n.
 
+
+
 # Opettajan palvelupolku: kouluvuosi + case
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/designday1/freppa1_small.jpg)
+
+
 
 ## 1. Vuosisuunnitelma
 ## 2. Päätös mitä tekee sähköisesti
