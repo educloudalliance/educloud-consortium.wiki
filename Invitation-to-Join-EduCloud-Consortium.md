@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small.png)
 
-EduCloud eli koulutuksen pilviväylä is a pioneering operations and technology model in which a national ecosystem is built to unite the users and buyers as well as the developers and service providers of educational services. The concept joins together diverse players in a win-win manner by employing community development and open source principles.
+EduCloud (koulutuksen pilviväylä) is a pioneering operations and technology model in which a national ecosystem is built to unite the users and buyers as well as the developers and service providers of educational services. The concept joins together diverse players in a win-win manner by employing community development and open source principles.
 
 ## The Purpose and Operations of the Consortium
 * Being responsible for the maintenance, administration and developmental coordination of  the EduCloud
