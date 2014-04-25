@@ -18,7 +18,7 @@ EduCloud (koulutuksen pilviväylä) is a pioneering operations and technology mo
 
 
 ## The Operations and Future of the Consortium
-The founding phase of the consortium spans until the end of 2014. The consortium assembles May 5 and May 21 2014 in the premises of Sitra - The Finnish Innovation Fund (Itämerentori 2, Helsinki) to outline its management policies and principles. The chairperson for the founding phase is Anssi Vanjoki. Detailed information will be sent to the joining organizations separately.
+The founding phase of the consortium spans until the end of 2014. The consortium assembles May 5 and May 21 2014 in the premises of Sitra - The Finnish Innovation Fund (Itämerentori 2, Helsinki) to outline its management policies and principles. Detailed information will be sent to the joining organizations separately.
 
 The aim is to establish the operation from the beginning of year 2015. At that point the members of the consortium will define the future administrative and operational principles for both the EduCloud consortium and community.
 
@@ -60,7 +60,7 @@ Companies and communities can join the consortium as per the following membershi
 
 
 ## How to join?
-Those interested in joining the consortium are to contact either Jarkko Moilanen or Timo Väliharju by May 5. Contact information can be found at the end of the invitation.
+Those interested in joining the consortium are to contact either Jarkko Moilanen or Timo Väliharju by May 8. Contact information can be found at the end of the invitation.
 
 The following information is needed in writing from each member organization:
 
