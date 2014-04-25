@@ -68,8 +68,8 @@ In the first workshop we will focus on [selecting use cases](https://github.com/
 ## Pilviväylä Pilot Design Day 2
 **Description:** In the second Pilot Design Day we continue the work started earlier. e-Learning platform providers are expected to identify and invite headmasters from suitable schools, which will be used as platforms for pilot. The use cases and pilot schools are matched at this event. Participating organizatiosn are the same as in Design Day 1 + headmasters. 
  
-* **Date & time:** 19.5.2014 (Planned, not final)
-* **Location:** Tampere. Details will be sent by email. 
+* **Date & time:** 19.5.2014, 10-16
+* **Location:** Tampere, New Factory / Väinö Linnan aukio 15, 3rd Floor. 
 * **Lead:** Gosei Oy
 
 ## X-Road Developer Day (Pilviväylä project personnel only)
