@@ -4,7 +4,7 @@
 
 ## Teacher action
 
-**Before the course**
+### Before the course
 
 1) Evaluation of the old course version (need analysis)
 
@@ -23,7 +23,7 @@ _TEACHER CAN USE PILVIVÄYLÄ-SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 
 _TEACHER CAN USE PILVIVÄYLÄ-SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 
-**During the course**
+### During the course
 
 _TEACHER CAN USE PILVIVÄYLÄ-SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 
@@ -41,7 +41,7 @@ _TEACHER CAN USE PILVIVÄYLÄ-SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 _Coming soon ..._
 
 
-### Group
+** Group **
 
 * Joni Eskelinen (Mobie)
 * Kari Vatanen (Mobie)
