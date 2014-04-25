@@ -18,7 +18,7 @@ EduCloud eli koulutuksen pilviväylä on uraauurtava toiminta- ja teknologiamall
 
 
 ## Konsortion toiminta ja tulevaisuus
-Konsortion perustamisvaihe kestää vuoden 2014 loppuun. Konsortio kokoontuu 9.5. ja 21.5.2014 Sitran tiloissa (Itämerentori 2, Helsinki) määrittämään toimintalinjoja ja periaatteita. Tarkemmat tiedot lähetetään liittyville organisaatioille erikseen. 
+Konsortion perustamisvaihe kestää vuoden 2014 loppuun. Konsortio kokoontuu 9.5. ja 19.5.2014 Sitran tiloissa (Itämerentori 2, Helsinki) määrittämään toimintalinjoja ja periaatteita. Tarkemmat tiedot lähetetään liittyville organisaatioille erikseen. 
 
 Vuoden 2015 alusta toiminta pyritään vakiinnuttamaan ja konsortion jäsenorganisaatiot määrittelevät jatkossa käytettävät hallinnointi- ja toimintaperiaatteet sekä EduCloud-konsortiolle että yhteisölle.
 
