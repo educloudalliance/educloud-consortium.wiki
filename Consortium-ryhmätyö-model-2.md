@@ -1,4 +1,5 @@
-# Case: Teacher action, technical details and course
+# Case course: Teacher action and technical details
+
 ![](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/blob/master/images/designday1/3_small.png?raw=true)
 
 ## Teacher action
