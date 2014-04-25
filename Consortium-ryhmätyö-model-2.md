@@ -5,27 +5,29 @@
 
 **Before the course**
 
-1. Evaluation of the old course version (need analysis)
-2. Access to Pilviväylä-service (www.pilvivayla.fi or e.g. own LMS -->)
+1) Evaluation of the old course version (need analysis)
+2) Access to Pilviväylä-service through www.pilvivayla.fi or form e.g. own LMS.
 
 Start of an iterative design process:
 * Teacher searches and evaluates learning materials in the service
 * Teacher can download free try samples (e.g. publisher books, business in students)
 * Teacher gives feedback to materials (e.g. likes or thumbs up)
 
-3. Teacher goes to own LMS, works with the material and prepares new version of the course
+3) Teacher goes to own LMS, works with the material and prepares new version of the course
 
 _TEACHER CAN USE STEP 2 SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 
-4. Course starts
+4) Course starts
 
 _TEACHER CAN USE STEP 2 SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 
-5. Course is in action
+**During the course**
 
 _TEACHER CAN USE STEP 2 SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 
-6. Course ends
+5. Course ends
+
+**After the course**
 
 _TEACHER CAN USE STEP 2 SERVICES ANY TIME HE/SHE WANTS DURING THE COURSE!_
 
