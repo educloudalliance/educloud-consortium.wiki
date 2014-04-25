@@ -5,6 +5,8 @@
 
 **Before the course**
 
+1. Evaluation of the old course version
+2. sdfsdf 
 
 
 ### Group
