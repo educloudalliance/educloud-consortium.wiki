@@ -7,6 +7,7 @@
 **Before the course**
 
 1) Evaluation of the old course version (need analysis)
+
 2) Access to Pilviväylä-service through www.pilvivayla.fi or form e.g. own LMS.
 
 Start of an iterative design process:
