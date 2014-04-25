@@ -1,4 +1,3 @@
-
 EduCloud eli koulutuksen pilviväylä is a pioneering operations and technology model in which a national ecosystem is built to unite the users and buyers as well as the developers and service providers of educational services. The concept joins together diverse players in a win-win manner by employing community development and open source principles.
 
 ## The Purpose and Operations of the Consortium
@@ -25,51 +24,51 @@ The aim is to establish the operation from the beginning of year 2015. At that p
 Companies and communities can join the consortium as per the following membership models. The fee payable at this point covers a seat in the founding phase, the right to participate in the decision making during this phase (1 vote per company, 5 votes per central organization) and the membership of the consortium for the year 2014.
 
 **1. Startups**
-Active for less than 3 years
-Price: 1 500 €
+* Active for less than 3 years
+* Price: 1 500 €
 
 **2. Small companies**
-Active for over 3 years
-Under 10 million € turnover
-Price: 3 000 €
+* Active for over 3 years
+* Under 10 million € turnover
+* Price: 3 000 €
 
-3. Big companies
-Active for over 3 years
-Over 10 million € turnover
-Price: 10 000 €
+**3. Big companies**
+* Active for over 3 years
+* Over 10 million € turnover
+* Price: 10 000 €
 
-4. Large-scale enterprises
-Active for over 3 years
-Over 50 million € turnover
-Price: 20 000 €
+**4. Large-scale enterprises**
+* Active for over 3 years
+* Over 50 million € turnover
+* Price: 20 000 €
 
-5. Central organizations and trade unions
-National central organizations and trade unions such as VKL (The Federation of the Finnish Media Industry), AKAVA (The Confederation of Unions for Professional and Managerial Staff in Finland),  SAK (The Central Organisation of Finnish Trade Unions), OAJ (Trade Union of Education in Finland) etc.
-Price: 100 000 €
+**5. Central organizations and trade unions**
+* National central organizations and trade unions such as VKL (The Federation of the Finnish Media Industry), AKAVA (The Confederation of Unions for Professional and Managerial Staff in Finland),  SAK (The Central Organisation of Finnish Trade Unions), OAJ (Trade Union of Education in Finland) etc.
+*Price: 100 000 €
 
-6. Institutes of higher education
-Universities, universities of applied sciences and other parallel communities including non-formal education
-Price: 7 500 €
+**6. Institutes of higher education**
+* Universities, universities of applied sciences and other parallel communities including non-formal education
+* Price: 7 500 €
 
-7. Municipalities / federations of municipalities
-Price: 10 000 €
+**7. Municipalities / federations of municipalities**
+* Price: 10 000 €
 
-8. Others
-Price: 10 000 €
+**8. Others**
+*Price: 10 000 €
 
 
-How to join?
+## How to join?
 Those interested in joining the consortium are to contact either Jarkko Moilanen or Timo Väliharju by May 5. Contact information can be found at the end of the invitation.
 
 The following information is needed in writing from each member organization:
-The complete name of the organization
-Invoicing address
-VAT identification number
-Membership model (see the above chart, we reserve the right to changes)
-Name, email address and phone number of a contact person
+1. * The complete name of the organization
+1. * Invoicing address
+1. * VAT identification number
+1. * Membership model (see the above chart, we reserve the right to changes)
+1. * Name, email address and phone number of a contact person
 
 
-Contact Information
+## Contact Information
 
 Jarkko Moilanen
 Project Manager, EduCloud
