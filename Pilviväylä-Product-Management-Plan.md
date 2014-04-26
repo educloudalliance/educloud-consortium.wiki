@@ -35,6 +35,8 @@ This section defines organisations and persons for roles. The management group d
 | **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
 | **Administrator (repository)** |  |
 | **Integrator** | |
+| **Community Manager** | Anna Wilkman, COSS |
+| **Quality Assuarance Manager** | |
 | **Organisations that provide deployment support** | Relevant in this case ? |
 
 
