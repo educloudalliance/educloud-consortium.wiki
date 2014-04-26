@@ -84,7 +84,7 @@ This section describes how Pilviväylä documentation will be managed.
 | ----- | -------- | -------  |
 | **Functional description** |   |   |
 | **Main user's guide** |  |   |
-| **Installation guide & environment** | * Kysy service | * https://github.com/koulutuksenpilvivayla/pilvivayla-kysy/wiki/Installing-Pilviväylä-Kysy-service  |
+| **Installation guide & environment** | Installing Pilviväylä Services |  https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki/Installing-Pilviväylä-Services  |
 | **Developer's guide** | Development guidelines | https://github.com/koulutuksenpilvivayla/pilvivayla-development/wiki  |
 | **Database description** | Pilviväylä architecture and services | https://confluence.csc.fi/pages/viewpage.action?pageId=37815138  |
 | **Service guide** |  |   |
