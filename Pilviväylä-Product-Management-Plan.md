@@ -37,7 +37,7 @@ This section defines organisations and persons for roles. The management group d
 | **Integrator** | |
 | **Community Manager** | Anna Wilkman, COSS |
 | **Quality Assuarance Manager** | |
-| **Organisations that provide deployment support** | Relevant in this case ? |
+| **Organisations that provide deployment support** | DIGILE, CSC, UpCloud (Antti Vilpponen) |
 
 
 ## 4. Pilviväylä – life cycle management
