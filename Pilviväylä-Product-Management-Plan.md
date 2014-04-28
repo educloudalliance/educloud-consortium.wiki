@@ -32,7 +32,7 @@ This section defines organisations and persons for roles. The management group d
 | **Name and structure of Community** |  |
 | **Management Group / Steering Group** |  |
 | **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
-| **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Systems and Solutions) |
+| **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Source Software) |
 | **Administrator (repository)** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM)  Jarkko Moilanen, Thomas Vikberg, Ville Jyrkkä |
 | **Integrator** | |
 | **Community Manager** | Anna Wilkman, COSS |
