@@ -21,6 +21,7 @@
 ## Tuotehallinta
 ### Ryhmä 3: Tuotekehityksen strategia
 * Yhteisön käyttö osana kehitystä
+* Lisensointimalli
 * Avoimuus ja läpinäkyvyys: miten toteutetaan
 * Palkatun kehitystiimin tarve ja kokoonpano, kenen alaisuudessa?
 
