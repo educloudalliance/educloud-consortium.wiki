@@ -27,7 +27,6 @@
 ### Ryhmä 4: Kehityksen organisointi ja ohjaus
 * Dokumentaatio- ja standardointitarpeet
 * Uusien ominaisuuksien lisääminen palveluun: prosessi ja päätöksenteko
-<ul>
 <li>Kehitys trio (Johdon työrukkanen):</li>
 <ul>
 <li>Yhteisömanagerin tehtävät</li>
