@@ -1,7 +1,8 @@
-
 # Case Opetusmateriaalia opettajille (TBD)
 
-![](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/blob/master/images/designday1/WP_20140407_013.jpg)
+![design-day1 post-it](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/designday1/WP_20140407_013.jpg)
+
+
 
 ## Opettaja & oppija
 
