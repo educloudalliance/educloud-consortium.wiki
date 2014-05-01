@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small.png"/>
+<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png"/>
 
 * Dokumentin tila: draft
 * Vastuuhenkilö: Jarkko Moilanen (OKM)
