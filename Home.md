@@ -11,13 +11,7 @@ Product management | Future plans | Organization & Decision making | Pilviväyl�
 
 ## EduCloud Consortium Members 2014
 
-<table>
-<tr><td><h4>CBTec Oy</h4></td><td><h4>e-Oppi Oy</h4></td><td><h4>Your company?</h4></td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/member-logos/cbtec.jpg"/></td> 
-<td><img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/member-logos/eoppi.png"/></td>
-<td>Read more! <a href="https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Invitation-to-Join-EduCloud-Consortium">Invitation to participate.</a></td>
-</tr>
-</table>
+Member list here after Consortium Workgroup days. 
 
 ## Latest news
 * 6.5.2014: [Pilviväylä project hosts webinar about practical X-Road experiences 22.5.2014] (https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Webinar:-Practical-X-Road-Experiences) 
