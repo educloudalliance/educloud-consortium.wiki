@@ -66,7 +66,7 @@ This section describes how financing practices could be arranged after releasing
 | Role / Activity | Financing | 
 | ----- | -------- | 
 | **Product Manager** |   |
-| **Trustee (openness)** |  |
+| **Coordinator (openness)** |  |
 | **Integrator** |  |
 | **Maintaining repository** |  |
 | **Developing new features** |  |
