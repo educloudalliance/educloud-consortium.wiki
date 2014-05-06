@@ -23,10 +23,10 @@ In the first workshop we have two topics to discuss and make needed decisions:
 **Material:** 
 * Links to some materials which describe the VTT product management model. 
 
-If your company wants to participate in forming the Finnish Edutech Consortium, contact us at: [email here]. COSS will keep public track of companies involved. 
+If your company wants to participate in forming the Finnish Edutech Consortium, [see details here](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Invitation-to-Join-EduCloud-Consortium). COSS will keep public track of companies involved. 
 
 * **Date & Time:** 9.5.2014.  
-* **Location:** Sitra, Itämerentori 2. 
+* **Location:** OKM, Meritullinkatu 1, Helsinki. 
 * **Lead:** VTT
 
 
