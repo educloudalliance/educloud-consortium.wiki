@@ -3,7 +3,7 @@
 Pilviväylä project hosts a free webinar in which Haltu Oy and City of Espoo share their experiences about doing development and testing on top of X-Road (Palveluväylä). 
 
 The webinar will consist of the following presentations: 
-* X-Road development from startup percpective (Haltu Oy)
+* X-Road development from startup perspective (Haltu Oy)
 * Health care systems and X-Road (City of Espoo)
 
 After each presentation, we will have time for a few questions. 
