@@ -20,6 +20,7 @@ Product management | Future plans | Organization & Decision making | Pilviväyl�
 </table>
 
 ## Latest news
+* 6.5.2014: [Pilviväylä project hosts webinar about practical X-Road experiences 22.5.2014] (https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Webinar:-Practical-X-Road-Experiences) 
 * 25.4.2014: [Invitation to Join EduCloud Consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Invitation-to-Join-EduCloud-Consortium) / EduCloud konsortion muodostaminen alkoi
 * 1.4.2014: [Opettajille tuotetaan opetusmateriaalia pilvipalveluna](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Opettajille-tuotetaan-opetusmateriaalia-pilvipalveluna)
 * 31.3.2014: Looking for Scrum master, [see more in Finnish](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Scrum-Master-koulutuksen-pilviv%C3%A4yl%C3%A4--projektiin)
