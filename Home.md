@@ -14,6 +14,7 @@ Product management | Future plans | Organization & Decision making | Pilviväyl�
 Member list here after Consortium Workgroup days. 
 
 ## Latest news
+* 7.5.2014: Agenda for the first EduCloud consortium meeting announced [here](http://coss.fi/2014/05/07/first-educloud-consortium-meeting/)
 * 6.5.2014: [Pilviväylä project hosts webinar about practical X-Road experiences 22.5.2014] (https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Webinar:-Practical-X-Road-Experiences) 
 * 25.4.2014: [Invitation to Join EduCloud Consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Invitation-to-Join-EduCloud-Consortium) / EduCloud konsortion muodostaminen alkoi
 * 1.4.2014: [Opettajille tuotetaan opetusmateriaalia pilvipalveluna](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Opettajille-tuotetaan-opetusmateriaalia-pilvipalveluna)
