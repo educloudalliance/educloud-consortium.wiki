@@ -28,3 +28,5 @@
 * Identified risks, how risks should be mitigated etc.)
 
 ### Group 5 Result 
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2015.02.50-small.jpg)
+[link to larger image]https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2015.02.50.jpg)
