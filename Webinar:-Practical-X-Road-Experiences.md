@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png)
 
-Pilviväylä project hosts a free webinar in which Haltu Oy and City of Espoo share their experiences about doing development and testing on top of X-Road (Palveluväylä). 
+**Pilviväylä project hosts a free webinar** in which Haltu Oy and City of Espoo share their experiences about doing development and testing on top of X-Road (Palveluväylä). 
 
 ![Haltu](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/haltu_logo_small.png)
 ![Espoo](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/logo_espoo.jpg)
