@@ -3,9 +3,9 @@
 ## 1. Consortium rules 
 * E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…
 
-
-
 ### Group 1 Result 
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2014.59.16-small.jpg)
+[link to larger image](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2014.59.16.jpg)
 
 ## 2. General framework of the consortium 
 * Working practices of the consortium, the developer community, the development group etc. 
