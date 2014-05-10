@@ -1,18 +1,24 @@
 ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png)
 
 Pilviväylä project hosts a free webinar in which Haltu Oy and City of Espoo share their experiences about doing development and testing on top of X-Road (Palveluväylä). 
+
 **This webinar will be in Finnish!**
-
-The webinar will consist of the following presentations: 
-* X-Road development from startup perspective (Haltu Oy)
-* Piloting in X-Road (City of Espoo)
-
-After each presentation, we will have time for a few questions. 
-
-Participants are not given voice commenting opportunities, but you can use platform chat feature. This session will be recorded for later public use. 
 
 ## Details
 * Date: 22.5.2014
 * Time: 12:00 - 15:00
 * Address: https://connect.funet.fi/xroad
+
+## Preliminary agenda:
+* 12:00 - 12:05 Welcoming words and last minute instructions for participants (Jarkko Moilanen)
+* 12:05 - 12:30 About X-Road and how to participate (Pekka Muhonen, CSC)
+* 12:30 - 13:30 X-Road development from startup perspective (Ilkka Hakkari, Haltu Oy)
+* 13:30 - 14:30 Piloting in X-Road (Kari Kankaanhuhta, City of Espoo)
+* 14:30 - 14:55 Time for a few general QA
+* 14:55 - 15:00 Wrap up (Jarkko Moilanen)
+
+After each presentation, we will have time for a few questions. The time for questions and answers is included (in the above timetable) in the given timeslot. 
+
+Participants are not given voice commenting opportunities, but you can use platform chat feature. This session will be recorded for later public use. 
+
 
