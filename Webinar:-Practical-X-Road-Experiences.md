@@ -27,3 +27,4 @@ Participants are not given voice commenting opportunities, but you can use platf
 
 ## Supported by JulkICT lab
 ![JulkICT lab](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/julkict.jpg)
+https://wiki.julkict.fi/julkict/avoin-data/julkict-lab
