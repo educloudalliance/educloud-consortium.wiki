@@ -9,7 +9,7 @@ Pilviväylä project hosts a free webinar in which Haltu Oy and City of Espoo sh
 * Time: 12:00 - 15:00
 * Address: https://connect.funet.fi/xroad
 
-## Preliminary agenda:
+## Preliminary agenda
 * 12:00 - 12:05 Welcoming words and last minute instructions for participants (Jarkko Moilanen)
 * 12:05 - 12:30 About X-Road and how to participate (Pekka Muhonen, CSC)
 * 12:30 - 13:30 X-Road development from startup perspective (Ilkka Hakkari, Haltu Oy)
