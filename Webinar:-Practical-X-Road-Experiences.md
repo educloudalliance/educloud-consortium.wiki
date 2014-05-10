@@ -2,6 +2,10 @@
 
 Pilviväylä project hosts a free webinar in which Haltu Oy and City of Espoo share their experiences about doing development and testing on top of X-Road (Palveluväylä). 
 
+![Haltu](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/haltu_logo_small.png)
+![Espoo](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/logo_espoo.jpg)
+![CSC](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/logo-www.jpeg)
+
 **This webinar will be in Finnish!**
 
 ## Details
@@ -21,7 +25,5 @@ After each presentation, we will have time for a few questions. The time for que
 
 Participants are not given voice commenting opportunities, but you can use platform chat feature. This session will be recorded for later public use. 
 
-![Haltu](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/haltu_logo_small.png)
-![Espoo](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/logo_espoo.jpg)
-![CSC](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/logo-www.jpeg)
+## Supported by JulkICT lab
 ![JulkICT lab](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/julkict.jpg)
