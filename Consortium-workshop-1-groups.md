@@ -18,6 +18,7 @@
 * Community engagement of developers, end-users…
 
 ### Group 3 Result 
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2014.54.12-small.jpg)
 
 (## 4. Technologies **WAS NOT FORMED** 
 * Choices from different aspects (e.g. Palveluväylä, architecture), trends of technologies, enhancement of technologies, etc.)
