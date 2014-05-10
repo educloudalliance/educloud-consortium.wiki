@@ -2,6 +2,8 @@
 
 ## 1. Consortium rules 
 * E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2014.54.12-small.jpg)
+
 
 ### Group 1 Result 
 
