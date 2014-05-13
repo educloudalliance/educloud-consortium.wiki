@@ -72,9 +72,14 @@ In the first workshop we will focus on [selecting use cases](https://github.com/
 * **Location:** Tieteidentalo, Kirkkokatu 6, 00170 Helsinki.
 * **Lead:** Gosei Oy
 
+## X-Road webinar 
+**Description:** Pilviväylä project hosts a free webinar in which Haltu Oy and City of Espoo share their experiences about doing development and testing on top of X-Road (Palveluväylä). 
+* **Date & time:** 22.5.2014 
+Read more from: [xroad webinar](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Webinar:-Practical-X-Road-Experiences)
+
 ## X-Road Developer Day (Pilviväylä project personnel only)
 **Description:** Day long X-road education. Instructor from Estonia. Organized by CSC.  
-* **Date & time:** 28.3.2014 
+* **Date & time:** xx.x.2014 
 * **Location:** Helsinki 
 * **Lead:** CSC/Aktors.ee
 * **Material:** Read/listen more about X-road in Finnish from here http://wms.magneetto.com/VM/2014_0306_seminaari/view
