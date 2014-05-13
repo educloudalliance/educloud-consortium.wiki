@@ -4,7 +4,7 @@ Pilviväylä Consortium is planned to be the organization responsible for Pilviv
 
 The overall timetable towards pilot is below. The dates given in the image might change, but it should give you an overview of what happens and when. Items in the roadmap are discussed below the image. The dates are listed under the topics and those should be obeyed. Expect the written dates to be more accurate than the ones in image.  
 
-![Roadmap](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/roadmap16-4-2014.png)
+![Roadmap](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/roadmap-13-5.png)
 
 ***
 ## Consortium Kickoff (Organizer meetup, private)
