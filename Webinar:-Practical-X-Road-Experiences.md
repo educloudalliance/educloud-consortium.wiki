@@ -23,7 +23,7 @@
 * 12:00 - 12:05 Welcoming words and last minute instructions for participants (Jarkko Moilanen)
 * 12:05 - 12:30 About X-Road and how to participate (Pekka Muhonen, CSC)
 * 12:30 - 13:30 X-Road development from startup perspective (Ilkka Hakkari, Haltu Oy)
-* 13:30 - 14:30 Piloting in X-Road (Kari Kankaanhuhta, City of Espoo)
+* 13:30 - 14:30 **[CANCELLED]** Piloting in X-Road (Kari Kankaanhuhta, City of Espoo)
 * 14:30 - 14:55 Time for a few general QA
 * 14:55 - 15:00 Wrap up (Jarkko Moilanen)
 
