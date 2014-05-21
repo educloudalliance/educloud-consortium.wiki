@@ -30,3 +30,7 @@
 ### Group 5 Result 
 ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2015.02.50-small.jpg)
 [link to larger image](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/workgroupday1/2014-05-09%2015.02.50.jpg)
+
+
+### Presentations
+<script async class="speakerdeck-embed" data-id="3cbb3c70ba530131591f7adb46f8c051" data-ratio="1.33333333333333" src="//speakerdeck.com/assets/embed.js"></script>
