@@ -4,7 +4,7 @@
 * 10:10 – 10:30 [was cancelled] Viewpoints from The Office of the Data Protection Ombudsman
 * 10:30 – 11:00 Product Management (Jukka Kääriäinen)
 * 11:00 – 11:30 Open Source and EduCloud Community Development (Timo Väliharju)
-* 11:30 – 12:00 Towards Consortium (Jarkko Moilanen)
+* 11:30 – 12:00 [Towards Consortium](https://speakerdeck.com/pilvivayla/educloud-consortium-basic-material-introduction) (Jarkko Moilanen)
 <ul><li>Framework, legal aspects, working practices (decision making, meetings, etc.)</li>
 <li>Draft framework for the afternoon workshop</li>
 </ul>
