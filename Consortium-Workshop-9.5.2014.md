@@ -31,9 +31,4 @@
 * 15:45 – 16:00 Summary and Closing (Jarkko Moilanen)
 
 
-## Workgroup themes:
-
-
-
-
-[Link to group results](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups)
+[Direct link to all group results](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups)
