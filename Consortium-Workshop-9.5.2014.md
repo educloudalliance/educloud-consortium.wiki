@@ -26,9 +26,9 @@
 * [General framework of the consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#2-general-framework-of-the-consortium)
 <ul><li>Working practices of the consortium, the developer community, the development group etc.</li></ul>
 * [Developing and enhancing the developer community](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#3-developing-and-enhancing-the-developer-community)
-* Technologies
+* Technologies **[was not formed]**
 <ul><li>Choices from different aspects (e.g. Palveluväylä, architecture), trends of technologies, enhancement of technologies, etc.</li></ul>
-* Risk management
+* [Risk management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#5-risk-management)
 <ul><li>Identified risks, how risks should be mitigated etc.)</li></ul>
 
 
