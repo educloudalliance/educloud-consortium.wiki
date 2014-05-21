@@ -34,4 +34,4 @@ Contact Jarkko Moilanen (jarkko . moilanen -ät- minedu . fi )
 ## Partners
 Pilviväylä development is supported by JulkICT lab 
 
-![JulkICT lab](https://wiki.julkict.fi/julkict/avoin-data/julkict-lab/JulkICTLab_banneri.jpg)
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/webinar-xroad/julkict.jpg)
