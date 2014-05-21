@@ -5,7 +5,7 @@ Workshop was held in Tieteidentalo, Helsinki 19.5.2014, 09:30 - 16:00.
 * 10:00 – 10:10 Opening (Jarkko Moilanen)
 * 10:10 – 10:30 [Summary of the results of the workshop on 09-May-2014](https://speakerdeck.com/pilvivayla/pilvivayla-workshop-19-may-2014-agenda-and-previous-ws-results) 
 * 10:30 – 10:50 [Introduction of the workshop method: Four groups, World Cafe –method with three phases, slide 8-> ](https://speakerdeck.com/pilvivayla/pilvivayla-workshop-19-may-2014-agenda-and-previous-ws-results)
-* 10:50 – 11:00 Expectations of the workshop (Jarkko Moilanen)
+* 10:50 – 11:00 [Food for thought](https://speakerdeck.com/pilvivayla/consortium-workshop-19-dot-5-2014-educloud-consortium-basic-material-extended-introduction-and-food-for-thought) (Jarkko Moilanen)
 * 11:00 – 12:00 Workshop (First phase)
 * 12:00 – 13:00 Lunch
 * 13:00 – 14:00 Workshop (Second phase)
