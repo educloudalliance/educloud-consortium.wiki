@@ -11,9 +11,8 @@ Workshop was held in Tieteidentalo, Helsinki 19.5.2014, 09:30 - 16:00.
 * 13:00 – 14:00 Workshop (Second phase)
 * 14:00 – 14:15 Break
 * 14:15 – 15:00 Presentations (Third phase)
-<ul>
-* [Consortium rules](https://speakerdeck.com/pilvivayla/consortium-workshop-19-dot-5-2014-group-1-consortium-rules) 
-* [Role descriptions](https://speakerdeck.com/pilvivayla/consortium-workshop-19-dot-5-2014-group-2-role-descriptions)
+<ul><li> [Consortium rules](https://speakerdeck.com/pilvivayla/consortium-workshop-19-dot-5-2014-group-1-consortium-rules) </li> 
+<li> [Role descriptions](https://speakerdeck.com/pilvivayla/consortium-workshop-19-dot-5-2014-group-2-role-descriptions) </li>
 <li> [Financing and Ownership](https://speakerdeck.com/pilvivayla/consortium-workshop-19-dot-5-2014-group-3-financing-and-ownership) </li>
 </ul>
 
