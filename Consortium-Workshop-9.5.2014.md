@@ -23,7 +23,7 @@
 ## Workshop Themes:
 * [Consortium rules](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#1-consortium-rules)
 <ul><li>E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…</li></ul>
-* General framework of the consortium
+* [General framework of the consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#2-general-framework-of-the-consortium)
 <ul><li>Working practices of the consortium, the developer community, the development group etc.</li></ul>
 * Developing and enhancing the developer community
 * Technologies
