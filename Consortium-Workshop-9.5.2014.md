@@ -1,3 +1,5 @@
+Workshop was held in Ministry of Education and Culture 9.5.2014, 09:30 - 16:00. 
+
 ## Agenda:
 * 09:30 – 10:00 Morning coffee and tea
 * 10:00 – 10:10 Opening (Jarkko Moilanen)
