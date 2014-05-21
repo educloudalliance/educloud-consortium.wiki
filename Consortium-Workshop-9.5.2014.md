@@ -31,4 +31,6 @@
 * Risk management
 <ul><li>Identified risks, how risks should be mitigated etc.)</li></ul>
 
-* [Link to group results](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups)
+
+
+[Link to group results](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups)
