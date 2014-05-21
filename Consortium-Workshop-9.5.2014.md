@@ -16,20 +16,23 @@
 * 13:30 Afternoon coffee and tea
 * 14:00 – 14:15 Break
 * 14:15 – 15:00 Developing solutions and actions (categorising, solution proposals) (Second phase)
-* 15:00 – 15.45 Summary of the results (presentation of group work, 4×10 min) (Third phase)
+* 15:00 – 15.45 Summary of the results (presentation of group work, 4×10 min) (Third phase) 
+<ul>
+<li> [Consortium rules](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#1-consortium-rules)</li>
+<ul><li>E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…</li></ul>
+<li>[General framework of the consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#2-general-framework-of-the-consortium)</li>
+<ul><li>Working practices of the consortium, the developer community, the development group etc.</li></ul>
+<li>[Developing and enhancing the developer community](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#3-developing-and-enhancing-the-developer-community)</li>
+<li>Technologies **[was not formed]**</li>
+<ul><li>Choices from different aspects (e.g. Palveluväylä, architecture), trends of technologies, enhancement of technologies, etc.</li></ul>
+<li>[Risk management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#5-risk-management)</li>
+<ul><li>Identified risks, how risks should be mitigated etc.)</li></ul>
+</ul>
 * 15:45 – 16:00 Summary and Closing (Jarkko Moilanen)
 
 
 ## Workgroup themes:
-* [Consortium rules](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#1-consortium-rules)
-<ul><li>E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…</li></ul>
-* [General framework of the consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#2-general-framework-of-the-consortium)
-<ul><li>Working practices of the consortium, the developer community, the development group etc.</li></ul>
-* [Developing and enhancing the developer community](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#3-developing-and-enhancing-the-developer-community)
-* Technologies **[was not formed]**
-<ul><li>Choices from different aspects (e.g. Palveluväylä, architecture), trends of technologies, enhancement of technologies, etc.</li></ul>
-* [Risk management](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#5-risk-management)
-<ul><li>Identified risks, how risks should be mitigated etc.)</li></ul>
+
 
 
 
