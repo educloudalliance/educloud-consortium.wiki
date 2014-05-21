@@ -2,7 +2,7 @@
 * 09:30 – 10:00 Morning coffee and tea
 * 10:00 – 10:10 Opening (Jarkko Moilanen)
 * 10:10 – 10:30 [was cancelled] Viewpoints from The Office of the Data Protection Ombudsman
-* 10:30 – 11:00 Product Management (Jukka Kääriäinen)
+* 10:30 – 11:00 [Product Management](https://speakerdeck.com/pilvivayla/product-management-vtt-educloud-consortium-workgroup-day) (Jukka Kääriäinen)
 * 11:00 – 11:30 Open Source and EduCloud Community Development (Timo Väliharju)
 * 11:30 – 12:00 [Towards Consortium](https://speakerdeck.com/pilvivayla/educloud-consortium-basic-material-introduction) (Jarkko Moilanen)
 <ul><li>Framework, legal aspects, working practices (decision making, meetings, etc.)</li>
