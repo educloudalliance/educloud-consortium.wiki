@@ -1,7 +1,7 @@
 ## Agenda:
 * 09:30 – 10:00 Morning coffee and tea
 * 10:00 – 10:10 Opening (Jarkko Moilanen)
-* 10:10 – 10:30 Viewpoints from The Office of the Data Protection Ombudsman
+* 10:10 – 10:30 [was cancelled] Viewpoints from The Office of the Data Protection Ombudsman
 * 10:30 – 11:00 Product Management (Jukka Kääriäinen)
 * 11:00 – 11:30 Open Source and EduCloud Community Development (Timo Väliharju)
 * 11:30 – 12:00 Towards Consortium (Jarkko Moilanen)
