@@ -25,7 +25,7 @@
 <ul><li>E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…</li></ul>
 * [General framework of the consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#2-general-framework-of-the-consortium)
 <ul><li>Working practices of the consortium, the developer community, the development group etc.</li></ul>
-* Developing and enhancing the developer community
+* [Developing and enhancing the developer community](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#3-developing-and-enhancing-the-developer-community)
 * Technologies
 <ul><li>Choices from different aspects (e.g. Palveluväylä, architecture), trends of technologies, enhancement of technologies, etc.</li></ul>
 * Risk management
