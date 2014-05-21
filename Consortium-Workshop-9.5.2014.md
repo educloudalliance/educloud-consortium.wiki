@@ -20,7 +20,7 @@
 * 15:45 – 16:00 Summary and Closing (Jarkko Moilanen)
 
 
-## Workshop Themes:
+## Workgroup themes:
 * [Consortium rules](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#1-consortium-rules)
 <ul><li>E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…</li></ul>
 * [General framework of the consortium](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-workshop-1-groups#2-general-framework-of-the-consortium)
