@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
+![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png)
 
 Membership models for EduCloud consortium are described here. It must be noted that the membership models (of the future) are decided during the summer 2014. 
 
