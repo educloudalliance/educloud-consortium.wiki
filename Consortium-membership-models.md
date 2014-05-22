@@ -1,10 +1,6 @@
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/logo-orig/Logo_versaali/Logo_Koulutuksen_Pilvivayla_versaali_RGB.png" style="float:left;"/>
 
-Membership models for EduCloud consortium are described here. You will find Finnish version below the English one. 
-
-It must be noted that the membership models (of the future) are decided during the summer 2014. 
-
-
+Membership models for EduCloud consortium are described here. It must be noted that the membership models (of the future) are decided during the summer 2014. 
 
 <table style="height: 414px;" width="754">
 <tbody>
