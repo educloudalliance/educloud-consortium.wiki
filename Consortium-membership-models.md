@@ -72,26 +72,3 @@ Membership models for EduCloud consortium are described here. It must be noted t
 </tbody>
 </table>
 
-## Startup
-* What is startup: 
-* Price to enter:
-
-## SME
-* What is SME:
-* Price to enter: 
-
-## Large organization (business)
-* What is large organization:
-* Price to enter: 
-
-## Federation 
-* What is federation:
-* Price to enter: 
-
-## University
-* What is university:
-* Price to enter: 
-
-## Municipality/Federation of Municipalities 
-* What is municipality/Federation of Municipalities: 
-* Price to enter: 
