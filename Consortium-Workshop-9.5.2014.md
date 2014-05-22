@@ -5,7 +5,7 @@ Workshop was held in Ministry of Education and Culture 9.5.2014, 09:30 - 16:00.
 * 10:00 – 10:10 Opening (Jarkko Moilanen)
 * 10:10 – 10:30 [was cancelled] Viewpoints from The Office of the Data Protection Ombudsman
 * 10:30 – 11:00 [Product Management](https://speakerdeck.com/pilvivayla/product-management-vtt-educloud-consortium-workgroup-day) (Jukka Kääriäinen)
-* 11:00 – 11:30 Open Source and EduCloud Community Development (Timo Väliharju)
+* 11:00 – 11:30 [Open Source and EduCloud Community Development](https://speakerdeck.com/pilvivayla/open-source-and-educloud-community-development) (Timo Väliharju)
 * 11:30 – 12:00 [Towards Consortium](https://speakerdeck.com/pilvivayla/educloud-consortium-basic-material-introduction) (Jarkko Moilanen)
 <ul><li>Framework, legal aspects, working practices (decision making, meetings, etc.)</li>
 <li>Draft framework for the afternoon workshop</li>
