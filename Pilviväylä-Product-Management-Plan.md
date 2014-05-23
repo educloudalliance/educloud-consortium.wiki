@@ -28,9 +28,15 @@ This section defines organisations and persons for roles. The management group d
 
 | Role | Name / Organisation | 
 | ----- | -------- | 
-| **Owner** |   |
-| **Name and structure of Community** |  |
-| **Management Group / Steering Group** |  |
+| **Owner** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM) (in pilot phase?) |
+| **Name and structure of Community** | Educloud consortium  consists of [viite konsortion jäsenlistaan] |
+| **Management Group / Steering Group** | Development Steering Group:
+-	Product manager
+-	Community manager
+-	Quality assurance manager
+-	Chief Architect
+-	X consortium representatives
+ |
 | **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
 | **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Source Software) |
 | **Administrator (repository)** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM)  Jarkko Moilanen, Thomas Vikberg, Ville Jyrkkä |
