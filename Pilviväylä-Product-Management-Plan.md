@@ -53,15 +53,13 @@ This section describes activities of life cycle management.
 | **Developer community meetings and responsibilities** | Developer community implements the changes to the Pilviväylä. EduCloud Development Group developes the Pilviväylä SW and integrates the contributions into Pilviväylä and is responsible about the integrity of the Pilviväylä SW. Volunteer Developers provide contribution to Pilviväylä as guided by EduCloud Development Group. The Internal Developement Team is working in cooperation with EduCloud Development Group to develop Pilviväylä SW.
 The works of the Internal Development Team is coordinated by EduCloud Development Group. Developer community works by using tools of social media and rely heavily on Github. Developer community meets when needed (technical meetings arranged by EduCloud Development Group). |
 | **Release planning** | Development Steering Group decides on release planning. A new release consists of the source code and related documentation. |
-| **Proposing change requests** | Developer community report new ideas, bugs and enhancements using GitHub issues. Non-technical persons (e.g. content providers, teachers, …) report ideas and enhancements using kysy-service (part of the Pilviväylä). 
-
-EduCloud Development Group collects feedback and requirements for Development Steering Group. |
-| **Processing change requests** | Product manager prepares a proposal for Steering Group based on change requests. |
-| **Deciding on change requests** | Steering Group mandates Product Manager's field of activities (i.e. which kinds of features / change requests will be implemented based on Product Manager's decision). Implementation of other kinds of features will be decided by Steering Group. |
+| **Proposing change requests** | Developer community report new ideas, bugs and enhancements using GitHub issues. Non-technical persons (e.g. content providers, teachers, …) report ideas and enhancements using kysy-service (part of the Pilviväylä). EduCloud Development Group collects feedback and requirements for Development Steering Group. |
+| **Processing change requests** | Development steering group (Product Manager) collects requirements into backlog and priorities them. Consortium representatives and Chief Architect are used as specialists when analysing requirements. Product Manager prepares a proposal based on discussion. |
+| **Deciding on change requests** | Development Steering Group decides based on Product Manager's proposal about the changes that are in line with the vision and concept of the Pilviväylä. The implementation of other kinds of features will be decided by Steering Group. |
 | **Implementing change requests** | Competitive bidding based on the definitions will be organised. An implementation project will be started. Product Manager will act as Project Manager. |
 | **Version control** | Version control of source code and releases is managed in GitHub. Source code is open and no limitations set for delivering it. |
-| **Accepting and introducing a new version** | New releases can be tested by Developer Community. Acceptance testing will be coordinated by Product Manager. Steering Group will accept releases for production. Steering Group members will inform about new releases using their own channels. |
-| **Urgent error correction to the main version** | Product Manager will coordinate urgent error corrections. |
+| **Accepting and introducing a new version** | Acceptance testing and reviews will be coordinated by Product Manager and Quality Assurance Manager. Development Steering Group will accept new Pilviväylä releases for production use. New releases of the Pilviväylä are validated by Consortium members in their development projects. Communicating new release … |
+| **Urgent error correction to the main version** | Development Steering Group (Product Manager) will coordinate urgent error corrections. |
 
 ## 5. Pilviväylä - financing practices
 
