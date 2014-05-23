@@ -34,10 +34,12 @@ This section defines organisations and persons for roles. The management group d
 | **Product manager** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM), Jarkko Moilanen, 050-346 0499, jarkko.moilanen@minedu.fi |
 | **Coordinator (Openness)** | Suomen avoimien tietojärjestelmien keskus – COSS ry (Centre for Open Source Software) |
 | **Administrator (repository)** | Opetus- ja kulttuuriministeriö (Ministry of Education and Culture, OKM)  Jarkko Moilanen, Thomas Vikberg, Ville Jyrkkä |
-| **Integrator** | |
 | **Community Manager** | Anna Wilkman, COSS |
 | **Quality Assuarance Manager** | |
 | **Organisations that provide deployment support** | DIGILE, CSC, UpCloud (Antti Vilpponen) |
+| **Developer Community: EduCloud Development Group** | Own development team that develops the base product and integrates the others contributions.  (Integrator?). EduCloud Development Group consists of: Demola team, Manager (Demola team), ...|
+| **Developer Community: Internal Development Team** | Companies that are part of the EduCould Consortium and develop own extensions to the Pilviväylä. |
+| **Developer Community: Volunteer Developers** | Developers that are not part of the Consortium but contribute to the Pilviväylä. E.g. researchers and students. |
 
 
 ## 4. Pilviväylä – life cycle management
