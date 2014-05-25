@@ -2,6 +2,8 @@
 
 **Pilviväylä project hosts a free webinar** in which Haltu Oy and City of Espoo share their experiences about doing development and testing on top of X-Road (Palveluväylä). 
 
+**WEBINAARIN ÄÄNITE: https://connect.funet.fi/p7tsy1pxrt7/**
+
 **LAST MINUTE CHANGE:** Espoo experiences are not unfortunately shared in this webinar. Instead you can view the Sitra seminar recording and presentation:
 * Link to presention and video: http://www.sitra.fi/uutiset/sahkoinen-asiointi/palveluvaylalle-vauhtia-espoon-onnistuneesta-kokeilusta
 * Link to pilot material: http://www.espoo.fi/fi-FI/Espoon_palveluvaylapilotin_kokemuksia(48775)
