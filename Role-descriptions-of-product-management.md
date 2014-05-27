@@ -17,3 +17,7 @@ This page contains role descriptions.
 | **Consortium representative** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Coordinator (Openness)** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Administrator (repository)** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **EduCloud Developer Team** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **EduCloud Developer Team Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Volunteer Developer** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **External Developer Team** | <ol><li> task.</li> <li> task. </li> </ol> |
