@@ -15,3 +15,5 @@ This page contains role descriptions.
 | **Quality assurance manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Chief Architect** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Consortium representative** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Coordinator (Openness)** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Administrator (repository)** | <ol><li> task.</li> <li> task. </li> </ol> |
