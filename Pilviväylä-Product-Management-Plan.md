@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png"/>
 
-* Dokumentin tila: draft
-* Vastuuhenkilö: Jarkko Moilanen (OKM)
+* Document status: draft
+* Responsible persons: Jarkko Moilanen (OKM) & Timo Väliharju (COSS)
 
 ## 1. Introduction
 This document describes Pilviväylä –service’s product management plan. Pilviväylä Management Group (EduCloud Steering Group) decides on changes to the document, and maintains this document.
