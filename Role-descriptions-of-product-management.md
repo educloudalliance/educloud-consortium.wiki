@@ -19,6 +19,6 @@ This page contains role descriptions.
 | **Administrator (repository)** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **EduCloud Developer Team** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **EduCloud Developer Team Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
-| **Volunteer Developer** | <ol><li>Beta testing.</li> <li> Additional online brand marketing. </li> </ol> |
+| **Volunteer Developer** | <ol><li>Bug hunting</li><li>Bug solving</li><li>UI translations</li><li>Beta testing.</li> <li> Additional online brand marketing. </li> </ol> |
 | **External Developer Team** | <ol><li>Develops features for company owned pilviväylä extension.</li></ol> |
 | **External Developer Team Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
