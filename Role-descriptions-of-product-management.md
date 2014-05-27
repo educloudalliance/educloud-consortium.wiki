@@ -11,7 +11,7 @@ This page contains role descriptions.
 | ----- | -------- | 
 | **Owner** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Product Manager** | A product manager, sometimes referred to as the "CEO" of the product, is responsible for orchestrating the various activities associated with ensuring that a product is delivered that meets users' needs.<ol><li>Day-to-day responsibilities of a product manager include creating and prioritizing the product backlog</li> <li>Define product strategy and roadmaps in co-operation with the other members of operative management group</li> <li>Is Voice of the customer</li><li>Conduct competitive analysis </li></ol> |
-| **Community Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Community Manager** | <ol><li>Communication/On the Ground Responder/Liaison – playing the intermediary role between company and community.</li> <li>Content Developer – whether it be video, pictures, forums, updates or blogging – creating a fresh supply of interesting news from the company and about the community</li> </ol> |
 | **Quality assurance manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Chief Architect** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Consortium representative** | <ol><li> task.</li> <li> task. </li> </ol> |
