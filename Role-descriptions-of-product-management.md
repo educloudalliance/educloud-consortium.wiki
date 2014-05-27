@@ -9,5 +9,5 @@ This page contains role descriptions.
 
 | Role | Tasks| 
 | ----- | -------- | 
-| **Role** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Product Owner** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Role** | <ol><li> task.</li> <li> task. </li> </ol> |
