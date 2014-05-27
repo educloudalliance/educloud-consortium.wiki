@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png"/>
 
 
-Role descriptions
+This page contains role descriptions.
 
 * Document status: draft
 * Responsible persons: Jarkko Moilanen (OKM) & Timo Väliharju (COSS)
