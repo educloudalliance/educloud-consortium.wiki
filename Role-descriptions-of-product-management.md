@@ -10,7 +10,7 @@ This page contains role descriptions.
 | Role | Tasks| 
 | ----- | -------- | 
 | **Owner** | <ol><li> task.</li> <li> task. </li> </ol> |
-| **Product Manager** | A product manager, sometimes referred to as the "CEO" of the product, is responsible for orchestrating the various activities associated with ensuring that a product is delivered that meets users' needs.<ol><li>Day-to-day responsibilities of a product manager include creating and prioritizing the product backlog</li> <li>Define product strategy and roadmaps </li> <li>Is Voice of the customer</li></ol> |
+| **Product Manager** | A product manager, sometimes referred to as the "CEO" of the product, is responsible for orchestrating the various activities associated with ensuring that a product is delivered that meets users' needs.<ol><li>Day-to-day responsibilities of a product manager include creating and prioritizing the product backlog</li> <li>Define product strategy and roadmaps in co-operation with the other members of operative management group</li> <li>Is Voice of the customer</li></ol> |
 | **Community Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Quality assurance manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Chief Architect** | <ol><li> task.</li> <li> task. </li> </ol> |
