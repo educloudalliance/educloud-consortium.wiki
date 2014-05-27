@@ -9,7 +9,8 @@ This page contains role descriptions.
 
 | Role | Tasks| 
 | ----- | -------- | 
-| **Product Owner** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Owner** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Product Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Community Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Quality assurance manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Chief Architect** | <ol><li> task.</li> <li> task. </li> </ol> |
