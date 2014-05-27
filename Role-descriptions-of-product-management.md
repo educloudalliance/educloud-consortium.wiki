@@ -10,4 +10,4 @@ This page contains role descriptions.
 | Role | Tasks| 
 | ----- | -------- | 
 | **Product Owner** | <ol><li> task.</li> <li> task. </li> </ol> |
-| **Role** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **Community Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
