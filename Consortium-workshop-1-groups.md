@@ -1,4 +1,4 @@
-## Workgoup results: Day 1, 8.5.2014
+## Workgoup results: Day 1, 9.5.2014
 
 ## 1. Consortium rules 
 * E.g. how new partners enter the consortium, how a partner leaves the consortium, how financing should be managed, how IPRs are managed, decision making,…
