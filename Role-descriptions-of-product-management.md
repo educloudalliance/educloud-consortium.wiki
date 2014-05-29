@@ -1,7 +1,8 @@
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png"/>
 
 
-This page contains role descriptions.
+This page contains role descriptions. Here's generic picture of EduCloud community layers and roles. 
+![Layers with roles](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/educloud-roles-700.png)
 
 * Document status: draft
 * Responsible persons: Jarkko Moilanen (OKM) & Timo Väliharju (COSS)
