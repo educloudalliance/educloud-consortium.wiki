@@ -7,7 +7,7 @@ Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem. Pilv
 Product management | Future plans 
 :-----------------|:---------------------
 <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Control%20Panel3.png"/> | <img src="https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-logo/master/metro/System%20Icons/Region%20and%20Language3.png"/> 
-<ul><li>[Product management plan](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4-Product-Management-Plan)</li></ul>  | <ul><li>[Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium)</li></ul> 
+<ul><li>[Product management plan](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Pilviv%C3%A4yl%C3%A4-Product-Management-Plan)</li><li>Community layers with roles</li></ul>  | <ul><li>[Roadmap to autumn pilot ](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Roadmap-to-Pilot-and--EduCloud-Consortium)</li></ul> 
 
 
 Organization & Decision making | Pilviväylä Pilot 2014
