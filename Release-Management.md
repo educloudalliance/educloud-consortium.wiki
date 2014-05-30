@@ -3,7 +3,7 @@ Aim is to make major release every year. In between aim is to make 2-3 smaller r
 
 Intention is that we can offer some kind of roadmap and predictability for the participating companies. 
 
-## Product backlogs in versions
+## Versioned Product backlogs
 
 * Current version roadmap 
 
