@@ -19,6 +19,6 @@ This page contains role descriptions. Here's generic picture of EduCloud communi
 | **Administrator (repository)** | <ol><li>Maintains all repositories</li> <li>In cooperation with Assurance Manager, designs and implements automated tests.</li><li>Manages team members in repositories</li> <li>Manages and develops contribution integration with Chief Architect.</li></ol> |
 | **EduCloud Developer Team** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **EduCloud Developer Team Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
-| **Volunteer Developer** | <ol><li>Bug hunting</li><li>Bug solving</li><li>Helps in UI translations</li><li>Beta testing.</li> <li> Additional online brand marketing. </li> <li>3rd Party Application development</li><li>API testing and development</li></ol> |
+| **Volunteer Developer** | <ol><li>Bug hunting</li><li>Bug solving</li><li>Helps in UI translations</li><li>Beta testing.</li> <li> Additional online brand marketing. </li> <li>3rd Party Application development</li><li>API testing and development</li><li>Creates local and regional groups (supported and wanted activity) in liaison with Community Manager</li></ol> |
 | **External Developer Team** | <ol><li>Develops features for company owned pilviväylä extension.</li><li>Develops Pilviväylä APIs and features in co-operation with others</li><li>Contributes code/features to upstream</li></ol> |
 | **External Developer Team Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
