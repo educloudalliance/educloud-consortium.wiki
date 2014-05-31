@@ -12,6 +12,11 @@ Aim is to make major release every year. In between aim is to make 2-3 smaller r
 1. version x.2. in June (smaller new eatures) and 
 1. version x.3. in September-October (again bug fixes but now for x.2.)
 
+## Automate and standardize
+Automation enables you to do repetitive tasks without tying up valuable human resources. Standardizing ensures that your automation's inputs and outputs are consistent every time. We need to define structure and acceptance criteria for the deployable platform we are delivering. 
+* What are the criteria? 
+
+
 ## Offer predictability
 Intention is that we can offer some kind of roadmap and predictability for the participating companies. This is achieved by having public product backlogs for each version - past, current and future. 
 
