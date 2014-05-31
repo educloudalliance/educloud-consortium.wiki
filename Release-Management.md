@@ -1,4 +1,4 @@
-Establishing a release cycle is vital because:
+## Establishing a release cycle is vital
 * It creates an opportunity to meaningfully discuss nonfunctional testing that the software may need.
 * It announces a timetable for when stakeholders can expect to get some functionality. If they know that functionality will be regularly released, they can get on with agreeing what that functionality will be.
 * It creates a routine with which all teams can align (including marketing and engineering).
