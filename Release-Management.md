@@ -2,6 +2,9 @@ Effective release management begins by controlling the process through formalize
 to plan, schedule, control and approve releases. Several of the tasks involved in controlling
 the process benefit substantially from automation. 
 
+Tools:
+* [Jenkins](http://jenkins-ci.org/)
+
 ## Establishing a release cycle is vital
 * It creates an opportunity to meaningfully discuss nonfunctional testing that the software may need.
 * It announces a timetable for when stakeholders can expect to get some functionality. If they know that functionality will be regularly released, they can get on with agreeing what that functionality will be.
