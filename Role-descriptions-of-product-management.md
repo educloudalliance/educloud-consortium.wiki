@@ -21,4 +21,4 @@ This page contains role descriptions. Here's generic picture of EduCloud communi
 | **EduCloud Developer Team Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
 | **Volunteer Developer** | <ol><li>Bug hunting</li><li>Bug solving</li><li>Helps in UI translations</li><li>Beta testing.</li> <li> Additional online brand marketing. </li> <li>3rd Party Application development</li><li>API testing and development</li><li>Creates local and regional groups (supported and wanted activity) in liaison with Community Manager</li></ol> |
 | **External Developer Team** | <ol><li>Develops features for company owned pilviväylä extension.</li><li>Develops Pilviväylä APIs and features in co-operation with others</li><li>Contributes code/features to upstream</li></ol> |
-| **External Developer Team Manager** | <ol><li> task.</li> <li> task. </li> </ol> |
+| **External Developer Team Manager** | <ol><li>Manages own team development process</li> <li>Acts as point of contact towards EduCloud Development Team Manager and if needed towards Development Steering Group</li> </ol> |
