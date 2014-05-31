@@ -43,6 +43,8 @@ The **Major** change involves a full release cycle, including marketing involvem
 
 **Patch version** goes up by one every time a patch is officially added to the version, usually including bug fixes only.
 
+See [semver.org](http://semver.org/) for more details
+
 ## Versioned Product backlogs
 
 * Current version roadmap 
