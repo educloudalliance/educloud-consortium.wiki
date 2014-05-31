@@ -4,6 +4,7 @@ the process benefit substantially from automation.
 
 Tools:
 * [Jenkins](http://jenkins-ci.org/)
+* JIRA for planning
 
 ## Establishing a release cycle is vital
 * It creates an opportunity to meaningfully discuss nonfunctional testing that the software may need.
