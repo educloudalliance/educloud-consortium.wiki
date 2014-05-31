@@ -39,9 +39,9 @@ Here's what we use: **Major.Minor.Patch version** .
 
 The **Major** change involves a full release cycle, including marketing involvement etc. 
 
-**Minor **is changed when a new feature or a major behavior change is added to the product.
+**Minor** is changed when a new feature or a major behavior change is added to the product.
 
-**Patch** version goes up by one every time a patch is officially added to the version, usually including bug fixes only.
+**Patch version** goes up by one every time a patch is officially added to the version, usually including bug fixes only.
 
 ## Versioned Product backlogs
 
