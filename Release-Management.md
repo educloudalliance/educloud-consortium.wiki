@@ -1,8 +1,13 @@
+Effective release management begins by controlling the process through formalized steps
+to plan, schedule, control and approve releases. Several of the tasks involved in controlling
+the process benefit substantially from automation. 
+
 ## Establishing a release cycle is vital
 * It creates an opportunity to meaningfully discuss nonfunctional testing that the software may need.
 * It announces a timetable for when stakeholders can expect to get some functionality. If they know that functionality will be regularly released, they can get on with agreeing what that functionality will be.
 * It creates a routine with which all teams can align (including marketing and engineering).
 * It gives customers confidence that they can order something and it will be delivered
+
 
 ## Year clock
 Aim is to make major release every year. In between aim is to make 2-3 smaller releases. Whether it is two or three is up to the Development Streering Group to decide. 
