@@ -1,3 +1,5 @@
+![EduCloud](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png)
+
 Effective release management begins by controlling the process through formalized steps
 to plan, schedule, control and approve releases. Several of the tasks involved in controlling
 the process benefit substantially from automation. 
