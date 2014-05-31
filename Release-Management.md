@@ -7,6 +7,8 @@
 ## Year clock
 Aim is to make major release every year. In between aim is to make 2-3 smaller releases. Whether it is two or three is up to the Development Streering Group to decide. 
 
+![Version year clock](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/yearclock.png)
+
 1. Major version x.0 will be released in January. 
 1. Version x.1. around March (bug fixes mainly for x.0), 
 1. version x.2. in June (smaller new eatures) and 
