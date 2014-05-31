@@ -33,6 +33,16 @@ Automation enables you to do repetitive tasks without tying up valuable human re
 ## Offer predictability
 Intention is that we can offer some kind of roadmap and predictability for the participating companies. This is achieved by having public product backlogs for each version - past, current and future. 
 
+## Version numbering scheme
+
+Here's what we use: **Major.Minor.Patch version** .
+
+The **Major** change involves a full release cycle, including marketing involvement etc. 
+
+**Minor **is changed when a new feature or a major behavior change is added to the product.
+
+**Patch** version goes up by one every time a patch is officially added to the version, usually including bug fixes only.
+
 ## Versioned Product backlogs
 
 * Current version roadmap 
