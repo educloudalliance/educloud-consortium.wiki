@@ -20,3 +20,4 @@ Workshop was held in Tieteidentalo, Helsinki 19.5.2014, 09:30 - 16:00.
 * 15:45 - 16:00 Summary and Closing (Jarkko Moilanen)
 
 
+Minutes for the workshop day can be found at https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Consortium-ws2:-minutes
