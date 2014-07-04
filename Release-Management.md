@@ -50,3 +50,6 @@ See [semver.org](http://semver.org/) for more details
 * Current version roadmap 
 
 * older versions...
+
+Stuff to see and merge into our model:
+* https://wiki.openstack.org/wiki/ReleaseCycle
