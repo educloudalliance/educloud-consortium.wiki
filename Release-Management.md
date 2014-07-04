@@ -51,5 +51,5 @@ See [semver.org](http://semver.org/) for more details
 
 * older versions...
 
-Stuff to see and merge into our model:
+## Stuff to see and merge into our model:
 * https://wiki.openstack.org/wiki/ReleaseCycle
