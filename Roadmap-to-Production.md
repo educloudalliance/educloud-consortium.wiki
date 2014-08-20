@@ -8,3 +8,6 @@ Pilviväylä/EduCloud pilot will be launched in Tampere (New Factory). Prelimina
 
 * Event will have own registratio which will be opened 15.9.2014. Address will be given here and in social media.  
 
+## Joint Baltic Event - end of January 2015
+OKM & COSS will organize in co-operatio with Estonia a Joint Baltic event with pedagogical and business twist. More details will be added here later. 
+
