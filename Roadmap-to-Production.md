@@ -51,3 +51,7 @@ This body will be responsible for:
 ## Joint Baltic Event - end of January 2015
 OKM & COSS will organize in co-operatio with Estonia a Joint Baltic event with pedagogical and business twist. More details will be added here later. 
 
+## Authentication tiger leap
+Development in creating new methods to authenticate are pushed together with private sector. This includes topics and areas such as:
+* Develoment of next generation authentication methods and accessories such as bracelets
+* Piloting bracelet authentication devices in about 100 schools (with various private companies, Meontrust included)
