@@ -19,15 +19,29 @@ Responsible body is COSS, which will focus on following areas:
 * Advancing EduCloud with international non-governmental and non-profit organisations
 
 ## Consortium will start in Jan 2015
-Officially EduCloud Consortium will start in Jan 2015. By the time agreement has been drafted and processes are clear (enough) so that everyday life can begin. Consortium will take the lead for the following items:
+Officially EduCloud Consortium will start in Jan 2015. By that time agreement has been drafted and processes are clear (enough) so that everyday life can begin. Consortium will take the deelopment lead for the following items:
  
 **Development item 1: Procurement process**
-* Jointly with Ministry of Education
+* Jointly with Ministry of Education and Ministry of Finance
 
 **Development item 2: License management**
-* 
 
-### 
+**Development item 3: Payment transactions management** 
+
+
+## Governmental focus 2015
+At the govermental level organizations will co-operate between Ministry of Education and Culture (lead), National Board of Education, Ministry of Finance, Ministry of Transport and Communications and CSC. Ministry of Education will also act as bridge towards Estonia. 
+
+This body will be responsible for:
+**Development item 1: authentication & role management to production level** 
+* Requires co-operation between Ministry of Education and Culture, Ministry of Transport and Communications and National Board of Education (opintopolku)
+* CSC assists in technical design
+* Implementation from private sector
+* see more [link here to auth stack documentation]
+
+**REST support and 'most wanted features'**
+* Fixing bugs and developing minor features identified in Pilot testing. 
+* REST support requires co-operation between Ministry of Finance and Ministry of Education and Culture. 
 
 ## Joint Baltic Event - end of January 2015
 OKM & COSS will organize in co-operatio with Estonia a Joint Baltic event with pedagogical and business twist. More details will be added here later. 
