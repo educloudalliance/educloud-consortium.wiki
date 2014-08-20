@@ -7,7 +7,14 @@ Pilviväylä/EduCloud pilot will be launched in Tampere (New Factory). Prelimina
 [Program here]
 
 ## International community building starts Jan 2015
-* COSS takes the responsibility for building international community around the development. 
+Responsible body is COSS, which will focus on following areas:
+* Acting as the community manager
+* Coordinating the open source community under the consortium
+* Building a global EduCloud community
+* Marketing and communications regarding the global community through a strong international open source network
+* Promoting educational cooperation both in Finland and internationally
+* Forming partnerships with other open source centres across the world and advancing EduCloud in collaboration with them
+* Advancing EduCloud with international non-governmental and non-profit organisations
 
 ## Consortium will start in Jan 2015
 Officially EduCloud Consortium will start in Jan 2015. By the time agreement has been drafted and processes are clear (enough) so that everyday life can begin. 
