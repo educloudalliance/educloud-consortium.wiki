@@ -23,10 +23,14 @@ Officially EduCloud Consortium will start in Jan 2015. By that time agreement ha
  
 **Development item 1: Procurement process**
 * Jointly with Ministry of Education and Ministry of Finance
+* locally configurable
+* process management tool
 
 **Development item 2: License management**
+* build-in (open source) and external (closed/open integration via APIs)
 
 **Development item 3: Payment transactions management** 
+* build-in (open source) and external (closed/open integration via APIs)
 
 
 ## Governmental focus 2015
