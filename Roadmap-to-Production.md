@@ -33,6 +33,7 @@ Officially EduCloud Consortium will start in Jan 2015. By that time agreement ha
 At the govermental level organizations will co-operate between Ministry of Education and Culture (lead), National Board of Education, Ministry of Finance, Ministry of Transport and Communications and CSC. Ministry of Education will also act as bridge towards Estonia. 
 
 This body will be responsible for:
+
 **Development item 1: authentication & role management to production level** 
 * Requires co-operation between Ministry of Education and Culture, Ministry of Transport and Communications and National Board of Education (opintopolku)
 * CSC assists in technical design
