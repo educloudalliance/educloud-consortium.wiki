@@ -45,8 +45,8 @@ This body will be responsible for:
 * see more [link here to auth stack documentation]
 
 **Development item 2: X-Road REST support and 'most wanted features'**
-* Fixing bugs and developing minor features identified in Pilot testing. 
-* X-Road REST support requires co-operation between Ministry of Finance, Ministry of Education and Culture, Estonian Information System Authority (ria.ee). 
+* Fixing bugs and developing minor features identified in Pilot testing. Read more [link here]
+* X-Road REST support requires co-operation between Ministry of Finance, Ministry of Education and Culture, Estonian Information System Authority (ria.ee). Read more from [link here]
 
 ## Joint Baltic Event - end of January 2015
 OKM & COSS will organize in co-operatio with Estonia a Joint Baltic event with pedagogical and business twist. More details will be added here later. 
