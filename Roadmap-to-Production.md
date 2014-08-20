@@ -53,5 +53,7 @@ OKM & COSS will organize in co-operatio with Estonia a Joint Baltic event with p
 
 ## Authentication tiger leap
 Development in creating new methods to authenticate are pushed together with private sector. This includes topics and areas such as:
-* Develoment of next generation authentication methods and accessories such as bracelets
-* Piloting bracelet authentication devices in about 100 schools (with various private companies, Meontrust included)
+* Develoment of next generation (wireless) authentication methods and accessories such as bracelets
+* We aim to pilot bracelet authentication devices in about 100 schools (with various private companies)
+* More companies and universities are welcome to join in development. 
+* WE suggest that Meontrust will act as lead
