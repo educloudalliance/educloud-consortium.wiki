@@ -15,5 +15,7 @@ Ministry of Education and Culture will develop authentication solution in cooper
 
 ### Wireless next generation auth devices
 
+
+
 ## Shared development towards one goal
 ![https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication.png](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication.png)
