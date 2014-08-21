@@ -1,1 +1,4 @@
-Authentication development roadmap details here
+Ministry of Education and Culture will develop authentication solution in cooperation with several other ministries and partners. 
+
+## Draft: roadmap
+![https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication-roadmap.png](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication-roadmap.png)
