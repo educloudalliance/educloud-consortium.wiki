@@ -45,7 +45,7 @@ This body will be responsible for:
 * see more [Authentication Development Roadmap](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Authentication-development)
 
 **Development item 2: X-Road REST support and integration patterns**
-* X-Road REST support requires co-operation between Ministry of Finance, Ministry of Education and Culture, Estonian Information System Authority (ria.ee). Read more from [link here]
+* X-Road REST support requires co-operation between Ministry of Finance, Ministry of Education and Culture, Estonian Information System Authority (ria.ee). Read more from [X Road REST support and integration patterns](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/X-Road-REST-support-and-integration-patterns)
 
 **Development item 3: 'Most wanted features'**
 * Fixing bugs and developing minor features identified in Pilot testing. Read more [link here]
