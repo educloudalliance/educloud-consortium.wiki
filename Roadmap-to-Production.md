@@ -42,7 +42,7 @@ This body will be responsible for:
 * Requires co-operation between Ministry of Education and Culture, Ministry of Transport and Communications and National Board of Education (opintopolku)
 * CSC assists in technical design
 * Implementation from private sector
-* see more [link here to auth stack documentation]
+* see more [Authentication Development Roadmap](https://github.com/koulutuksenpilvivayla/pilvivayla-consortium/wiki/Authentication-development)
 
 **Development item 2: X-Road REST support and integration patterns**
 * X-Road REST support requires co-operation between Ministry of Finance, Ministry of Education and Culture, Estonian Information System Authority (ria.ee). Read more from [link here]
