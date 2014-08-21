@@ -2,3 +2,5 @@ Ministry of Education and Culture will develop authentication solution in cooper
 
 ## Draft: roadmap
 ![https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication-roadmap.png](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication-roadmap.png)
+
+![https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication.png](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/authentication.png)
