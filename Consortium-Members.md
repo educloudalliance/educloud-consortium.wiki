@@ -10,8 +10,8 @@ The consortium members are:
 * Gofore Oy
 * Haltu Oy
 * Häme Municipal Federation for Professional Higher Education
-* The National Library of Finland (University of Helsinki)
 * Lahti University of Applied Sciences
+* Lapland University of Applied Sciences
 * Laurea University of Applied Sciences
 * Mediamaisteri Group Oy
 * Otavan Opisto / Otava Folk High School
@@ -23,6 +23,7 @@ The consortium members are:
 * Schildts & Söderströms Ab & Ab Edukustannus Oy
 * Tabletkoulu Oy
 * The Association of Finnish eLearning Centre
+* The National Library of Finland (University of Helsinki)
 * Ubiikki Oy
 * University of Jyväskylä
 * University of Turku
