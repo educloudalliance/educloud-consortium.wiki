@@ -17,7 +17,7 @@ The consortium members are:
 * Otavan Opisto / Otava Folk High School
 * Otava Publishing Company Ltd
 * Pirkanmaan ammattikorkeakoulu Oy
-* ROvio Entertainment Oy
+* Rovio Entertainment Oy
 * Sampo Software Oy
 * Sanoma Pro Oy
 * Schildts & Söderströms Ab & Ab Edukustannus Oy
