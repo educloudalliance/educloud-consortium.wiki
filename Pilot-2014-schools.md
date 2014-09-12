@@ -1,4 +1,4 @@
-On this page you'll find 2014 pilot schools. 
+On this page you'll find 2014 pilot schools. Selection of pilot schools is done in cooperation among EduCloud partners and orchestrated by Ubiikki Oy (Tero Rynkä). 
 <table>
 
 <thead>
