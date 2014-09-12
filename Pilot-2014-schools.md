@@ -7,8 +7,6 @@ On this page you'll find 2014 pilot schools.
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>-</td><td>-<7td><td>-</td>
-</tr>
+<tr><td>-</td><td>-</td><td>-</td></tr>
 </tbody>
 </table>
