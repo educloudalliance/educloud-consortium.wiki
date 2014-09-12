@@ -7,6 +7,7 @@ On this page you'll find 2014 pilot schools.
 </tr>
 </thead>
 <tbody>
+<tr>Sipoo<td>Sipoonlahden koulu</td><td>-</td><td>Moodle</td></tr>
 <tr><td>-</td><td>-</td><td>-</td></tr>
 </tbody>
 </table>
