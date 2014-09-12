@@ -3,11 +3,11 @@ On this page you'll find 2014 pilot schools.
 
 <thead>
 <tr>
-<th>Location</th><th>School name</th><th>Learning environment</th>
+<th>Location</th><th>Level</th><th>School name</th><th>Learning environment</th>
 </tr>
 </thead>
 <tbody>
-<tr><td>Sipoo</td><td>Sipoonlahden koulu</td><td>Moodle</td></tr>
+<tr><td>Sipoo</td><td>Peruskoulu</td><td>Sipoonlahden koulu</td><td>Moodle</td></tr>
 <tr><td>Porvoo</td><td>Albert Edelfeltin koulu</td><td>peda.net</td></tr>
 <tr><td>Porvoo</td><td>Vårberga skolan</td><td>peda.net</td></tr>
 <tr><td>Jyväskylä</td><td>-</td><td>peda.net</td></tr>
