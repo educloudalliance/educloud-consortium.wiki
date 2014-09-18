@@ -24,7 +24,7 @@ On this page you'll find 2014 pilot schools. Selection of pilot schools is done 
 <tr><td>Kauniainen</td><td>Peruskoulu?</td><td>Kasavuoren koulu</td><td>Unelmakoulu</td></tr>
 <tr><td>Kauniainen</td><td>Peruskoulu?</td><td>Hagelstamska skolan</td><td>Unelmakoulu</td></tr>
 <tr><td>Kauniainen</td><td>Lukio</td><td>Gymnasiet Grankulla samskola</td><td>It'sLearning</td></tr>
-<tr><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 
 </tbody>
 </table>
