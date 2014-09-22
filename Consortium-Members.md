@@ -10,8 +10,8 @@ The consortium members are:
 * Gofore Oy
 * Haltu Oy
 * Häme Municipal Federation for Professional Higher Education
+* Kuntien Tiera Oy
 * Lahti University of Applied Sciences
-* Lapland University of Applied Sciences
 * Laurea University of Applied Sciences
 * Mediamaisteri Group Oy
 * Otavan Opisto / Otava Folk High School
