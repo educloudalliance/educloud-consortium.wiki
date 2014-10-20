@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/EduCloudConsotrium_small2.png)
 
-Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem. Pilviväylä Consortium is planned to be the organization responsible for Pilviväylä service. Consortium will be formed during spring/summer 2014. In the same process Open Product Management Model (design by VTT) is applied to Pilviväylä service. [COSS – Centre for Open Source Software](http://coss.fi) will act as an umbrella for the consortium building. It has not been decided that "Pilviväylä product" will remain under COSS in the future. 
+Welcome to Pilviväylä Consortium - the home of Finnish Edutech ecosystem. Pilviväylä Consortium is planned to be the organization responsible for Pilviväylä service. Consortium will be formed during spring/summer 2014. In the same process Open Product Management Model (design by VTT) is applied to Pilviväylä service. [COSS – Centre for Open Systems and Solutions](http://coss.fi) will act as an umbrella for the consortium building. It has not been decided that "Pilviväylä product" will remain under COSS in the future. 
 
 ## Quick navigation
 
