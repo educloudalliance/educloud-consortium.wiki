@@ -18,8 +18,7 @@ Osa esityksistä on suomeksi ja osa muulla kielellä.
 Alla on ajat ja teemat webinaareille. 
 
 
-* 4.12.2014 Kehitysprosessi jota käytetään, Ville/Vesa
-** Esitys | webcast
+* 4.12.2014 Kehitysprosessi jota käytetään, Ville/Vesa (Esitys | webcast)
 * 18.12.2014 Materiaalin lisäys Bazaariin - Web käli ja API, Vesa
 
 
