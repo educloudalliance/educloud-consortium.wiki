@@ -23,7 +23,7 @@ Alla on ajat ja teemat webinaareille.
 
 
 Tulossa olevia aiheita:
-* Palveluväylä ja integrointi (tulossa)
+* Palveluväylä ja integrointi
 * Sisällöntuottajan näkökulma (avoin ja suljettu)
 * Bazaar käyttö oppimisympäristöjen kautta (useita alustoja, 1-2 kpl per sessio), alustojen vastaavat
 * Open source lisenssit (Martin?)
