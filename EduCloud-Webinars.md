@@ -12,7 +12,9 @@ Yksi sessio sisältää asiaa:
 ## Käytettävä kieli
 Osa esityksistä on suomeksi ja osa muulla kielellä. 
 
-Teemoja on useita:
+## Teemot ja ajankohdat
+Alla on ajat ja teemat webinaareille. 
+
 * Palveluväylä ja integrointi (Viron arkkitehti?)
 * Kehitysprosessi jota käytetään, Ville/Vesa
 * Bazaar käyttö oppimisympäristöjen kautta (useita alustoja, 1-2 kpl per sessio), alustojen vastaavat
