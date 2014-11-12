@@ -1,6 +1,16 @@
-Yhteisön tiedonjanon täyttämiseksi on syytä alkaa pitämään webinaareja kerran kuussa. Joka kuukausi on joku teema. Yksi sessio kestää tunnin ja siihen kuuluu yksi tai kaksi lyhyttä esitystä (joko 1 x 30 min tai 2 x 15 min) ja loppu aika sitten keskustelua.
+Yhteisön tiedonjanon täyttämiseksi on syytä alkaa pitämään webinaareja joka toinen viikko. 
 
-Webinaaripäivä on torstai ja ajankohta iltapäivällä klo 13-14. Osa esityksistä on suomeksi ja osa muulla kielellä. 
+## Rakenne ja ajankohta
+Yksi sessio sisältää asiaa:
+* yhdestä teemasta, 
+* kestää tunnin ja 
+* siihen kuuluu yksi tai kaksi lyhyttä esitystä (joko 1 x 30 min tai 2 x 15 min) ja 
+* loppu aika sitten keskustelua.
+
+**Webinaaripäivä on torstai** ja ajankohta iltapäivällä klo 13-14. 
+
+## Käytettävä kieli
+Osa esityksistä on suomeksi ja osa muulla kielellä. 
 
 Teemoja on useita:
 * Palveluväylä ja integrointi (Viron arkkitehti?)
