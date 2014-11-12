@@ -18,17 +18,19 @@ Osa esityksistä on suomeksi ja osa muulla kielellä.
 Alla on ajat ja teemat webinaareille. 
 
 
-* Kehitysprosessi jota käytetään, Ville/Vesa
-* Bazaar käyttö oppimisympäristöjen kautta (useita alustoja, 1-2 kpl per sessio), alustojen vastaavat
-* Materiaalin lisäys Bazaariin - Web käli ja API, Vesa
-* Open source lisenssit (Martin?)
-* Opettajan näkökulma (joku pilotissa ollut opettaja)
-* Korkeakoulunäkökulma
-* Ammatillisen opetuksen näkökulma
+* 4.12.2014 Kehitysprosessi jota käytetään, Ville/Vesa
+** Esitys | webcast
+* 18.12.2014 Materiaalin lisäys Bazaariin - Web käli ja API, Vesa
+
 
 Tulossa olevia aiheita:
 * Palveluväylä ja integrointi (tulossa)
 * Sisällöntuottajan näkökulma (avoin ja suljettu)
+* Bazaar käyttö oppimisympäristöjen kautta (useita alustoja, 1-2 kpl per sessio), alustojen vastaavat
+* Open source lisenssit (Martin?)
+* Opettajan näkökulma (joku pilotissa ollut opettaja)
+* Korkeakoulunäkökulma
+* Ammatillisen opetuksen näkökulma
 
 Kuka tahansa voi ehdottaa uusia aiheita lisäämällä tiketin Githubiin. Ehdota aihetta tai ehdota itseäsi pitämään esitys jostain aiheesta. 
 
