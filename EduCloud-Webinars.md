@@ -9,26 +9,30 @@ Yksi sessio sisältää asiaa:
 
 **Webinaaripäivä on torstai** ja ajankohta iltapäivällä klo 13-14. 
 
+Ei ennakkoilmoittautumista, vaan vedetään hatusta. Yleisö voi chatin kautta osallistua.
+
 ## Käytettävä kieli
 Osa esityksistä on suomeksi ja osa muulla kielellä. 
 
-## Teemot ja ajankohdat
+## Teemat ja ajankohdat
 Alla on ajat ja teemat webinaareille. 
 
-* Palveluväylä ja integrointi (Viron arkkitehti?)
+
 * Kehitysprosessi jota käytetään, Ville/Vesa
 * Bazaar käyttö oppimisympäristöjen kautta (useita alustoja, 1-2 kpl per sessio), alustojen vastaavat
 * Materiaalin lisäys Bazaariin - Web käli ja API, Vesa
 * Open source lisenssit (Martin?)
-* Sisällöntuottajan näkökulma (avoin ja suljettu)
 * Opettajan näkökulma (joku pilotissa ollut opettaja)
 * Korkeakoulunäkökulma
 * Ammatillisen opetuksen näkökulma
 
+Tulossa olevia aiheita:
+* Palveluväylä ja integrointi (tulossa)
+* Sisällöntuottajan näkökulma (avoin ja suljettu)
 
-Kuka tahansa voi ehdottaa uusia aiheita lisäämällä tiketin Githubiin. 
+Kuka tahansa voi ehdottaa uusia aiheita lisäämällä tiketin Githubiin. Ehdota aihetta tai ehdota itseäsi pitämään esitys jostain aiheesta. 
 
-Ei ennakkoilmoittautumista, vaan vedetään vaan. Yleisö voi chatin kautta osallistua.
+
 
 Joku sessiokerta voisi sitten olla webcast myös, esim tuo integrointi on aihe, jota keväällä pitää useammankin session voimin käsitellä ja niistä sessioista voisi olla joku myös fyysinen tapaaminen + webcast.
 
