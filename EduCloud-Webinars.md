@@ -14,8 +14,8 @@ Ei ennakkoilmoittautumista, vaan vedetään hatusta. Yleisö voi chatin kautta o
 ## Teemat ja ajankohdat
 Alla on ajat ja teemat webinaareille. 
 
-* 4.12.2014 Kehitysprosessi jota käytetään, Ville/Vesa (Esitys | webcast)
-* 18.12.2014 Materiaalin lisäys Bazaariin - Web käli ja API, Vesa
+* 4.12.2014 Development process used, Ville/Vesa. In English (slides | webcast)
+* 18.12.2014 Adding material to Bazaar - Web UI and API, Vesa. In English
 
 
 Tulossa olevia aiheita:
