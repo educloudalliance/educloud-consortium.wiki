@@ -10,4 +10,7 @@ LMS providers know their clients. They know what is the status and capability of
 To be able to utilize flexible piloting, all parties involved needs to know development roadmap. This is not in contradiction with the current practices in EduCloud since opennes and transparency is one of the main values. Therefore main architect will put out development roadmap to portal in the beginning of 2015. 
 
 ## Our school wants to pilot EduCloud, what to do?
-When a schools wants to pilot EduCloud, they need to contact their LMS provider. The LMS provider does the needed integrations if needed. EduCloud Alliance will not support the integrations money-wise. 
+When a schools wants to pilot EduCloud, they need to contact their LMS provider. The LMS provider does the needed integrations if needed. EduCloud Alliance will not support the integrations money-wise. Often the biggest issues are 
+* how to enable EduCLoud SSO (single sign-on) and 
+* how to access EduCloud BAzaar from LMS?
+
