@@ -14,3 +14,4 @@ When a schools wants to pilot EduCloud, they need to contact their LMS provider.
 * how to enable EduCLoud SSO (single sign-on) and 
 * how to access EduCloud BAzaar from LMS?
 
+Good news is that major LSM providers are or are beginning to integrate with EduCloud via open APIs. You should ask your provider whether they have already integrated to EduCloud. 
