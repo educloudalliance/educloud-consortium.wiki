@@ -1,0 +1,13 @@
+During 2014 we did some piloting with rather fixed model and options. Based on the experiences gained and feedback, we need to move towards flexible piloting model. Flexible piloting includes roles for content producers and consumers (teachers and students) and LMS providers. The latter two often go hand in hand. 
+
+## Content producers
+Content producers have been testing the flexible piloting model already 2014. The process is described in portal in Finnish. https://portal.educloudalliance.org/sisalto 
+
+## LMS providers & schools
+LMS providers know their clients. They know what is the status and capability of given school to adopt new practices. In the new flexible piloting model, development management and LMS providers together with schools define piloting for different schools at the time it best suites the school's needs. 
+
+Public development map
+To be able to utilize flexible piloting, all parties involved needs to know development roadmap. This is not in contradiction with the current practices in EduCloud since opennes and transparency is one of the main values. Therefore main architect will put out development roadmap to portal in the beginning of 2015. 
+
+Our school wants to pilot EduCloud, what to do?
+When a schools wants to pilot EduCloud, they need to contact their LMS provider. The LMS provider does the needed integrations if needed. EduCloud Alliance will not support the integrations money-wise. 
