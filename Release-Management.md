@@ -14,16 +14,27 @@ Tools:
 * It creates a routine with which all teams can align (including marketing and engineering).
 * It gives customers confidence that they can order something and it will be delivered
 
-
 ## Year clock
-Aim is to make major release every year. In between aim is to make 2-3 smaller releases. Whether it is two or three is up to the Development Streering Group to decide. 
 
-![Version year clock](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/yearclock.png)
+Aim is to make major release every year. In between aim is to make 3 smaller releases. 
 
-1. Major version x.0 will be released in January. 
-1. Version x.1. around March (bug fixes mainly for x.0), 
-1. version x.2. in June (smaller new eatures) and 
-1. version x.3. in September-October (again bug fixes but now for x.2.)
+Release cycle
+
+![Release cycle](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/ReleasingCycle.png)
+
+1 Major version x.0 will be released in January.
+2 Version x.1. around March 
+3 version x.2. in September 
+4 version x.3. in November-December 
+
+Major features.
+
+![Major features cycle](https://raw.githubusercontent.com/koulutuksenpilvivayla/pilvivayla-consortium/master/images/DevelopmentCycleMajorFeature.png)
+
+Major feature concept making time is in spring.  During the summer concepts are implemented, and testing and stabilizing time is in the  autumn. Major fetures are released with version x.0.
+
+Minor features can be released with minor releases x.1, x.2 or x.3. In addition to these, security fixes x.x.x are released whenever needed.
+
 
 ## Automate and standardize
 Automation enables you to do repetitive tasks without tying up valuable human resources. Standardizing ensures that your automation's inputs and outputs are consistent every time. We need to define structure and acceptance criteria for the deployable platform we are delivering. 
